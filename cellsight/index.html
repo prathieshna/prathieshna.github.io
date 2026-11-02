@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CellSight: 5G, LTE &amp; WiFi signal strength meter for Android</title>
+<meta name="description" content="CellSight shows what your phone is connected to and how strong the signal is: band, EARFCN, PCI, RSRP, RSRQ and SINR for every SIM, a WiFi channel analyzer, signal finder, speed test and widgets. No account; readings stay on your phone.">
+<link rel="canonical" href="https://prathieshna.github.io/cellsight/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E6EBF1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B2027" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CellSight">
+<meta property="og:url" content="https://prathieshna.github.io/cellsight/">
+<meta property="og:title" content="CellSight: 5G, LTE &amp; WiFi signal strength meter">
+<meta property="og:description" content="Band, channel and signal for every SIM, a WiFi channel analyzer, a signal finder that beeps like a metal detector, and soft home screen widgets.">
+<meta property="og:image" content="https://prathieshna.github.io/cellsight/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CellSight app screens: a live signal dial reading -85 dBm and a WiFi channel graph">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CellSight: 5G, LTE &amp; WiFi signal strength meter">
+<meta name="twitter:description" content="Band, channel and signal for every SIM, WiFi analyzer, signal finder and widgets. No account.">
+<meta name="twitter:image" content="https://prathieshna.github.io/cellsight/assets/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/signal-360.webp" type="image/webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward,cell_tower,check,cloud_off,download,expand_more,favorite,history,language,location_on,lock,my_location,network_check,no_accounts,notifications,pause,play_arrow,query_stats,sim_card,speed,stacked_line_chart,tune,vibration,widgets,wifi,wifi_find&display=block" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CellSight","alternateName":"CellSight: 5G LTE WiFi Signal","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 8.0 and above","softwareVersion":"1.0.0","installUrl":"https://play.google.com/store/apps/details?id=com.prathieshna.cellsight","description":"Signal strength meter and analyzer for 5G, LTE, 3G, 2G and WiFi on Android: band, channel and signal for every SIM, WiFi channel graph, signal finder, speed test, history export and home screen widgets. No account; readings stay on the device.","url":"https://prathieshna.github.io/cellsight/","image":"https://prathieshna.github.io/cellsight/assets/og.png","screenshot":["https://prathieshna.github.io/cellsight/assets/signal-720.webp","https://prathieshna.github.io/cellsight/assets/wifi-720.webp","https://prathieshna.github.io/cellsight/assets/finder-720.webp"],"author":{"@type":"Person","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --primary:#1E6BFF; --on-primary:#FFFFFF; --primary-container:#D6E4FF; --on-primary-container:#062A73;
+  --cyan:#22C1E6; --grad:linear-gradient(120deg,#1E6BFF,#22C1E6);
+  --secondary-container:#D7E1EE; --on-secondary-container:#14263F;
+  --tertiary-container:#C9F0F8; --on-tertiary-container:#003845;
+  --surface:#E6EBF1; --on-surface:#1F2833; --on-surface-variant:#5B6776;
+  --outline-variant:#C9D2DD;
+  --sc-low:#E6EBF1; --sc:#DEE4EB; --sc-high:#D6DDE6;
+  --hi:#FFFFFF; --lo:#A8B4C4;
+  --raised:0 10px 22px -10px var(--lo),0 -6px 14px -8px var(--hi);
+  --raised-h:0 18px 30px -12px var(--lo),0 -8px 18px -8px var(--hi);
+  --inset:inset 0 5px 10px -4px var(--lo),inset 0 -4px 8px -4px var(--hi);
+  --bezel:#12141A; --shadow:0 26px 48px -18px rgba(40,60,90,.5);
+  --navy:#111826;
+  --font:"Google Sans Flex","Google Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(16px,4vw,48px);
+  --emph:cubic-bezier(.2,0,0,1);
+  --spring:cubic-bezier(.34,1.45,.5,1);
+  --r-s:8px; --r-m:12px; --r-l:16px; --r-xl:24px; --r-xxl:28px;
+  --z1:#2EBD6B; --z2:#1E8FFF; --z3:#F2B705; --z4:#FF8A3D; --z5:#FF5A4F;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --primary:#5B9BFF; --on-primary:#00255E; --primary-container:#173A78; --on-primary-container:#D6E4FF;
+  --secondary-container:#2C3542; --on-secondary-container:#DCE4EF;
+  --tertiary-container:#0D4452; --on-tertiary-container:#C9F0F8;
+  --surface:#1B2027; --on-surface:#E6EAF0; --on-surface-variant:#9AA5B3;
+  --outline-variant:#323A45;
+  --sc-low:#1B2027; --sc:#20262E; --sc-high:#262D36;
+  --hi:#2C333D; --lo:#0B0D10;
+  --bezel:#3A4256; --shadow:0 26px 48px -18px rgba(0,0,0,.8);
+  --navy:#0B0F16;
+}}
+:root[data-theme=dark]{
+  --primary:#5B9BFF; --on-primary:#00255E; --primary-container:#173A78; --on-primary-container:#D6E4FF;
+  --secondary-container:#2C3542; --on-secondary-container:#DCE4EF;
+  --tertiary-container:#0D4452; --on-tertiary-container:#C9F0F8;
+  --surface:#1B2027; --on-surface:#E6EAF0; --on-surface-variant:#9AA5B3;
+  --outline-variant:#323A45;
+  --sc-low:#1B2027; --sc:#20262E; --sc-high:#262D36;
+  --hi:#2C333D; --lo:#0B0D10;
+  --bezel:#3A4256; --shadow:0 26px 48px -18px rgba(0,0,0,.8);
+  --navy:#0B0F16;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--surface);color:var(--on-surface);scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--surface)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--primary)}
+::selection{background:var(--primary-container);color:var(--on-primary-container)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:var(--r-s)}
+.skip{position:absolute;left:-999px;top:10px;background:var(--primary);color:var(--on-primary);padding:10px 18px;border-radius:999px;z-index:100;text-decoration:none}
+.skip:focus{left:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+.ms{font-family:"Material Symbols Outlined";font-weight:400;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;width:1em;overflow:hidden;white-space:nowrap;direction:ltr;font-feature-settings:"liga";-webkit-font-feature-settings:"liga";user-select:none;flex:none}
+h1,h2,h3{letter-spacing:-.02em;font-weight:600}
+h1{font-size:clamp(40px,6.4vw,68px);line-height:1.04;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4.2vw,48px);line-height:1.1;letter-spacing:-.025em}
+h3{font-size:20px;line-height:1.3}
+.num{font-variant-numeric:tabular-nums}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,1.9vw,21px);line-height:1.55;color:var(--on-surface-variant);max-width:34em}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--primary);margin-bottom:14px}
+.muted{color:var(--on-surface-variant)}
+
+.rp{position:fixed;left:0;top:0;right:0;height:3px;z-index:60;background:var(--grad);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 1px 0 var(--outline-variant)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--on-surface);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.brand img{width:36px;height:36px;border-radius:10px}
+nav ul{display:flex;gap:2px;list-style:none;align-items:center}
+nav a.l{display:block;text-decoration:none;color:var(--on-surface-variant);font-size:15px;font-weight:500;padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a.l:hover{background:var(--sc-high);color:var(--on-surface)}
+@media(max-width:900px){nav li.opt{display:none}}
+
+.rip{position:relative;overflow:hidden;isolation:isolate}
+.rip::before{content:"";position:absolute;inset:0;background:currentColor;opacity:0;transition:opacity .2s;pointer-events:none;z-index:-1}
+.rip:hover::before{opacity:.08}
+.rip:active::before{opacity:.14}
+.ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.2;transform:scale(0);animation:rp .65s var(--emph) forwards;pointer-events:none;z-index:-1}
+@keyframes rp{to{transform:scale(1);opacity:0}}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:border-radius .3s var(--spring),box-shadow .2s,transform .3s var(--spring)}
+.btn.fill{background:var(--grad);color:#fff;box-shadow:0 8px 20px -8px rgba(30,107,255,.7)}
+.btn.fill:hover{box-shadow:0 10px 26px -8px rgba(30,107,255,.85)}
+.btn.tonal{background:var(--surface);color:var(--on-surface);box-shadow:var(--raised)}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.white{background:#fff;color:#0B3B99}
+.btn:active{border-radius:14px;transform:scale(.97)}
+.btn .ms{font-size:20px}
+.gp{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14px;font-weight:600;text-decoration:none;padding:9px 18px 9px 12px;border-radius:999px;background:var(--primary-container);color:var(--on-primary-container);border:1px solid color-mix(in srgb,var(--primary) 35%,transparent);white-space:nowrap;transition:border-radius .3s var(--spring),box-shadow .2s,transform .3s var(--spring)}
+.gp .ms{font-size:20px}
+.gp:hover{box-shadow:0 2px 10px -2px rgba(30,107,255,.45)}
+.gp:active{border-radius:12px;transform:scale(.97)}
+@media(max-width:420px){.gp .full{display:none}}
+
+/* hero */
+.hero{position:relative;padding:clamp(32px,5vw,72px) 0 clamp(40px,6vw,80px);background:radial-gradient(900px 520px at 88% 10%,color-mix(in srgb,var(--cyan) 22%,transparent),transparent 70%),radial-gradient(560px 360px at 4% 92%,color-mix(in srgb,var(--primary) 14%,transparent),transparent 70%);overflow:hidden}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero .lead{margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:28px}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;padding:8px 14px 8px 10px;border-radius:999px;background:var(--surface);box-shadow:var(--raised);color:var(--on-surface-variant)}
+.chips .ms{font-size:18px;color:var(--primary)}
+.fine{margin-top:20px;font-size:14px;color:var(--on-surface-variant);max-width:34em}
+
+.phone{border:6px solid var(--bezel);border-radius:32px;overflow:hidden;background:var(--bezel);box-shadow:var(--shadow);aspect-ratio:1/2;position:relative}
+.phone img{width:100%;height:100%;object-fit:cover}
+.stage{position:relative;justify-self:center;width:min(100%,600px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);align-items:center}
+.stage .phone{grid-column:2;grid-row:1;width:100%;max-width:300px;justify-self:end}
+.stage .phone img{position:absolute;inset:0;opacity:0;transition:opacity .5s var(--emph)}
+.stage .phone img.on{opacity:1}
+
+/* live glance: soft-UI dual SIM card */
+.glance{grid-column:1;grid-row:1;position:relative;z-index:2;margin-right:-26%;width:126%;background:var(--surface);border-radius:var(--r-xxl);padding:18px;box-shadow:0 30px 50px -24px var(--lo),0 -10px 24px -12px var(--hi)}
+.g-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--on-surface-variant);text-transform:uppercase;letter-spacing:.05em}
+.g-live{display:inline-flex;align-items:center;gap:6px}
+.g-live i{width:8px;height:8px;border-radius:50%;background:var(--z1);box-shadow:0 0 0 0 rgba(46,189,107,.6);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(46,189,107,0)}100%{box-shadow:0 0 0 0 rgba(46,189,107,0)}}
+.g-play{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--surface);box-shadow:var(--raised);color:var(--on-surface-variant);transition:border-radius .3s var(--spring)}
+.g-play:active{border-radius:10px}
+.g-play .ms{font-size:20px}
+.g-sims{display:grid;gap:10px;margin-top:14px}
+.g-sim{border-radius:var(--r-l);box-shadow:var(--inset);padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center}
+.g-sim .b{font-weight:700;font-size:17px}
+.g-sim .c{font-size:13px;color:var(--on-surface-variant);grid-column:1}
+.g-sim .v{grid-column:2;grid-row:1/3;text-align:right;font-weight:700;font-size:26px;letter-spacing:-.02em;transition:color .4s}
+.g-sim .v small{display:block;font-size:12px;font-weight:600;letter-spacing:0;color:var(--on-surface-variant)}
+.g-sim .bar{grid-column:1/-1;height:6px;border-radius:99px;box-shadow:var(--inset);margin-top:8px;overflow:hidden}
+.g-sim .bar i{display:block;height:100%;border-radius:99px;background:var(--grad);transform-origin:0 50%;transition:transform .8s var(--emph)}
+.g-wifi{margin-top:10px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--on-surface-variant)}
+.g-wifi .dot{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;box-shadow:var(--raised);color:var(--primary)}
+.g-wifi b{color:var(--on-surface)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){
+  .stage{grid-template-columns:1fr;justify-items:center}
+  .stage .phone{grid-column:1;max-width:220px;justify-self:center}
+  .glance{grid-column:1;grid-row:2;margin:-60px 0 0;width:100%;max-width:380px}
+}
+
+/* stats */
+.stats{padding:clamp(28px,4vw,48px) 0 0}
+.stats .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stat{border-radius:var(--r-xxl);padding:22px 22px 20px;background:var(--surface);box-shadow:var(--raised);transition:border-radius .45s var(--spring),transform .45s var(--spring),box-shadow .3s}
+.stat:hover{border-radius:40px;transform:translateY(-3px);box-shadow:var(--raised-h)}
+.stat strong{display:block;font-size:clamp(40px,4.6vw,60px);line-height:1;font-weight:700;letter-spacing:-.04em}
+.stat span{display:block;margin-top:8px;font-size:15px;line-height:1.4;color:var(--on-surface-variant);max-width:13em}
+@media(max-width:860px){.stats .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section.s{padding:clamp(56px,8vw,112px) 0}
+.s.alt{background:var(--sc)}
+.head{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
+.head h2{margin-bottom:16px}
+
+/* tour: sticky phone */
+.how{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px);align-items:start}
+.how .sticky{position:sticky;top:96px;display:flex;justify-content:center}
+.how .phone{width:min(100%,280px)}
+.how .phone img{position:absolute;inset:0;opacity:0;transform:scale(1.03);transition:opacity .5s var(--emph),transform .7s var(--emph)}
+.how .phone img.on{opacity:1;transform:none}
+.rail{position:relative;list-style:none;display:grid;padding-left:56px}
+.rail::before,.rail::after{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:3px;border-radius:2px}
+.rail::before{background:var(--outline-variant)}
+.rail::after{background:var(--grad);transform-origin:0 0;transform:scaleY(var(--p,0));transition:transform .5s var(--emph)}
+.st{position:relative;min-height:56vh;display:flex;flex-direction:column;justify-content:center;padding:18px 0;opacity:.5;transition:opacity .4s var(--emph)}
+.st.act{opacity:1}
+.st::before{content:attr(data-n);position:absolute;left:-56px;top:calc(50% - 22px);width:44px;height:44px;border-radius:50%;background:var(--surface);box-shadow:var(--raised);color:var(--on-surface-variant);display:grid;place-items:center;font-weight:600;font-size:18px;transition:background .3s,color .3s,transform .5s var(--spring),border-radius .4s var(--spring)}
+.st.act::before{background:var(--grad);color:#fff;transform:scale(1.12);border-radius:14px}
+.st h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.02em;margin-bottom:10px}
+.st p{color:var(--on-surface-variant);max-width:30em}
+.st p+p{margin-top:10px}
+.st .mob{display:none}
+.src{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:14px}
+.src li{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;box-shadow:var(--inset);color:var(--on-surface-variant)}
+@media(max-width:900px){
+  .how{grid-template-columns:1fr}.how .sticky{display:none}
+  .rail{padding-left:0}.rail::before,.rail::after{display:none}
+  .st{min-height:0;opacity:1;padding:0 0 44px}
+  .st::before{position:static;margin-bottom:12px}
+  .st .mob{display:block;margin-top:20px}
+  .st .mob .phone{width:min(64%,230px)}
+  .how .st .mob .phone img{position:static;opacity:1;transform:none}
+}
+
+/* feature cards (raised soft UI) */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--surface);box-shadow:var(--raised);border-radius:var(--r-xxl);padding:24px;display:flex;flex-direction:column;gap:14px;transition:border-radius .45s var(--spring),transform .45s var(--spring),box-shadow .3s}
+.s.alt .card{background:var(--sc);--hi:color-mix(in srgb,#fff 70%,var(--sc))}
+.card:hover{border-radius:40px;transform:translateY(-3px);box-shadow:var(--raised-h)}
+.card:active{transform:scale(.985)}
+.card p{color:var(--on-surface-variant);font-size:16px;line-height:1.5}
+.card h3{font-size:19px}
+.ico{width:52px;height:52px;border-radius:50%;background:var(--surface);box-shadow:var(--raised);color:var(--primary);display:grid;place-items:center;flex:none;transition:border-radius .5s var(--spring),transform .5s var(--spring)}
+.s.alt .ico{background:var(--sc)}
+.card:hover .ico{border-radius:16px;transform:rotate(-6deg)}
+.card:nth-child(3n+2) .ico{color:#0FA89A}
+.card:nth-child(3n) .ico{color:#FF7A2F}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* signal zones band */
+.band{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.band .eyebrow{color:var(--cyan)}
+.band .lead{color:rgba(255,255,255,.8)}
+.bd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.bd h2{margin-bottom:16px}
+.zones{background:rgba(255,255,255,.06);border-radius:var(--r-xxl);padding:clamp(18px,2.6vw,30px);margin-top:26px}
+.zones h3{font-size:15px;font-weight:500;opacity:.85;margin-bottom:14px;letter-spacing:0}
+.zone{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 12px;border-radius:var(--r-m);transition:background .3s}
+.zone i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.zone b{font-weight:600}
+.zone span{font-size:14.5px;opacity:.85;text-align:right}
+.zone p{grid-column:2/-1;font-size:14px;opacity:.75;line-height:1.45}
+.zone.hl{background:rgba(255,255,255,.12)}
+.try{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18)}
+.try label{display:flex;justify-content:space-between;font-size:15px;opacity:.9}
+.try output{font-weight:700}
+.try input{width:100%;margin-top:10px;accent-color:var(--cyan)}
+.duo{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:1/1.15}
+.duo .phone{position:absolute;width:52%}
+.duo .phone.a{left:0;top:0;z-index:1}
+.duo .phone.b{right:0;bottom:0;z-index:2}
+.band .phone{--bezel:#05080D;border-color:#05080D}
+@media(max-width:900px){.bd{grid-template-columns:1fr}.duo{width:min(100%,340px)}}
+
+/* privacy */
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.trust{grid-template-columns:1fr}}
+.net{margin-top:clamp(28px,4vw,44px);background:var(--surface);box-shadow:var(--inset);border-radius:var(--r-xxl);padding:clamp(22px,3vw,36px)}
+.net h3{font-size:22px;margin-bottom:8px}
+.net p{max-width:46em;color:var(--on-surface-variant)}
+.net p+p{margin-top:10px}
+.net .btn{margin-top:18px}
+
+/* faq */
+.faq{max-width:820px;display:grid;gap:14px}
+details{background:var(--sc);border-radius:var(--r-xl);box-shadow:var(--raised);--hi:color-mix(in srgb,#fff 70%,var(--sc));transition:box-shadow .25s}
+details[open]{box-shadow:var(--inset)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:600;font-size:18px;border-radius:var(--r-xl)}
+summary::-webkit-details-marker{display:none}
+summary .ms{transition:transform .35s var(--emph);color:var(--on-surface-variant)}
+details[open] summary .ms{transform:rotate(180deg)}
+details .a{padding:0 24px 22px;color:var(--on-surface-variant);max-width:44em}
+details .a p+p{margin-top:10px}
+
+/* final cta */
+.final{padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,96px)}
+.cbox{position:relative;overflow:hidden;background:linear-gradient(135deg,#0B3B99,#1E6BFF 55%,#22C1E6);color:#fff;border-radius:clamp(32px,4vw,56px);padding:clamp(32px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.cbox h2{color:#fff;max-width:12em}
+.cbox p{color:rgba(255,255,255,.88);font-size:clamp(17px,1.6vw,20px);max-width:32em;margin:18px 0 28px}
+.cbox .ic{width:clamp(96px,16vw,180px);border-radius:26%;box-shadow:0 24px 40px -18px rgba(0,0,0,.6)}
+.cbox .waves{position:absolute;right:-120px;top:-120px;width:420px;height:420px;opacity:.14;pointer-events:none}
+.cbox>*{position:relative}
+.cbox>.waves{position:absolute}
+@media(max-width:700px){.cbox{grid-template-columns:1fr}.cbox .ic{order:-1;width:84px}}
+
+footer.site{background:var(--sc);padding:40px 0 48px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer.site ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px}
+footer.site a{color:var(--on-surface);font-weight:500;font-size:15px}
+footer.site .brand img{width:30px;height:30px;border-radius:8px}
+footer.site .brand{font-size:18px}
+.legal{width:100%;font-size:13.5px;color:var(--on-surface-variant);max-width:62em}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .5s var(--emph),transform .6s var(--emph);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .rvs{opacity:0;transform:translateY(26px) scale(.96);transition:opacity .5s var(--emph),transform .8s var(--spring);transition-delay:var(--d,0s)}
+.js .rvs.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv,.js .rvs{opacity:1;transform:none;transition:none}
+  .rp,.g-play{display:none}
+  .g-live i{animation:none}
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="rp" id="rp" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="CellSight, back to top"><img src="assets/icon-192.webp" width="36" height="36" alt="">CellSight</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li class="opt"><a class="l" href="#tour">Tour</a></li>
+        <li class="opt"><a class="l" href="#features">Features</a></li>
+        <li class="opt"><a class="l" href="#zones">Signal guide</a></li>
+        <li class="opt"><a class="l" href="#privacy">Privacy</a></li>
+        <li class="opt"><a class="l" href="#faq">FAQ</a></li>
+        <li><a class="gp rip" href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">play_arrow</span><span><span class="full">Get it on </span>Google Play</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">5G · LTE · WiFi signal analyzer for Android</p>
+      <h1 id="h-hero" class="rv" style="--d:.05s">See exactly what your phone <span class="grad">is connected to.</span></h1>
+      <p class="lead rv" style="--d:.1s">CellSight shows the band, channel and signal strength of every SIM, side by side, and maps the WiFi around you. Find the strongest spot for your phone or router, and keep a history of how your connection behaves.</p>
+      <div class="cta rv" style="--d:.15s">
+        <a class="btn fill rip" href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">play_arrow</span>Get it on Google Play</a>
+        <a class="btn tonal rip" href="#tour">Take the tour</a>
+      </div>
+      <ul class="chips rv" style="--d:.2s" aria-label="Highlights">
+        <li><span class="ms" aria-hidden="true">sim_card</span>Dual SIM</li>
+        <li><span class="ms" aria-hidden="true">no_accounts</span>No account</li>
+        <li><span class="ms" aria-hidden="true">lock</span>Readings stay on your phone</li>
+      </ul>
+      <p class="fine rv" style="--d:.24s">Free with a small banner ad, or remove ads with a one-time purchase. Every feature is free either way.</p>
+    </div>
+
+    <div class="stage rvs" style="--d:.12s" id="stage">
+      <div class="glance" role="group" aria-label="Example of a live dual SIM readout">
+        <div class="g-head"><span class="g-live"><i aria-hidden="true"></i>Live example</span><button class="g-play" id="gPlay" type="button" aria-label="Pause animation" aria-pressed="false"><span class="ms" aria-hidden="true">pause</span></button></div>
+        <div class="g-sims">
+          <div class="g-sim"><span class="b grad">LTE B3</span><span class="c">SIM 1 · 1857.5 MHz · PCI 388</span><span class="v num" id="v1">-89<small>dBm</small></span><div class="bar" aria-hidden="true"><i id="b1"></i></div></div>
+          <div class="g-sim"><span class="b grad">5G n78</span><span class="c">SIM 2 · 3550 MHz · 100 MHz</span><span class="v num" id="v2">-97<small>dBm</small></span><div class="bar" aria-hidden="true"><i id="b2"></i></div></div>
+        </div>
+        <div class="g-wifi"><span class="dot"><span class="ms" aria-hidden="true">wifi</span></span><span><b class="num" id="v3">-42 dBm</b> · Ch 153 · 1200 Mbps</span></div>
+      </div>
+      <div class="phone">
+        <img class="on" src="assets/signal-360.webp" srcset="assets/signal-360.webp 360w, assets/signal-720.webp 720w" sizes="300px" width="360" height="720" alt="CellSight Signal screen: a dial reading -85 dBm, Good, for LTE band 3 on SIM 2" fetchpriority="high">
+        <img src="assets/bands-360.webp" srcset="assets/bands-360.webp 360w, assets/bands-720.webp 720w" sizes="300px" width="360" height="720" alt="" aria-hidden="true">
+        <img src="assets/wifi-360.webp" srcset="assets/wifi-360.webp 360w, assets/wifi-720.webp 720w" sizes="300px" width="360" height="720" alt="" aria-hidden="true" loading="lazy">
+        <img src="assets/finder-360.webp" srcset="assets/finder-360.webp 360w, assets/finder-720.webp 720w" sizes="300px" width="360" height="720" alt="" aria-hidden="true" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="CellSight at a glance">
+  <div class="wrap"><div class="grid">
+    <div class="stat rvs"><strong class="num grad">2</strong><span>SIMs measured side by side</span></div>
+    <div class="stat rvs" style="--d:.06s"><strong class="num grad">3</strong><span>WiFi bands: 2.4, 5 and 6 GHz</span></div>
+    <div class="stat rvs" style="--d:.12s"><strong class="num grad">7</strong><span>free speed-test servers to pick from</span></div>
+    <div class="stat rvs" style="--d:.18s"><strong class="num grad">10</strong><span>languages, including Sinhala</span></div>
+  </div></div>
+</section>
+
+<section class="s" id="tour" aria-labelledby="h-tour">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Tour</p>
+      <h2 id="h-tour" class="rv">Everything your modem knows, made readable.</h2>
+      <p class="lead rv">Every screen below is from the real app, running on a dual SIM phone.</p>
+    </div>
+    <div class="how">
+      <div class="sticky" aria-hidden="true">
+        <div class="phone" id="hwPhone">
+          <img class="on" src="assets/signal-360.webp" srcset="assets/signal-360.webp 360w, assets/signal-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+          <img src="assets/bands-360.webp" srcset="assets/bands-360.webp 360w, assets/bands-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+          <img src="assets/wifi-360.webp" srcset="assets/wifi-360.webp 360w, assets/wifi-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+          <img src="assets/finder-360.webp" srcset="assets/finder-360.webp 360w, assets/finder-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+          <img src="assets/history-360.webp" srcset="assets/history-360.webp 360w, assets/history-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+          <img src="assets/widgets-360.webp" srcset="assets/widgets-360.webp 360w, assets/widgets-720.webp 720w" sizes="280px" width="360" height="720" alt="" loading="lazy">
+        </div>
+      </div>
+      <ol class="rail" id="rail">
+        <li class="st act" data-n="1">
+          <h3>A live dial for every SIM</h3>
+          <p>Switch between SIM 1 and SIM 2 and watch RSRP move on a dial coloured from very poor to excellent. RSRQ, SINR and CQI sit right below, along with whether that SIM carries your mobile data.</p>
+          <div class="mob"><div class="phone"><img src="assets/signal-360.webp" srcset="assets/signal-360.webp 360w, assets/signal-720.webp 720w" sizes="230px" width="360" height="720" alt="Signal screen with a dial reading -85 dBm and tiles for RSRQ, SINR and CQI" loading="lazy"></div></div>
+        </li>
+        <li class="st" data-n="2">
+          <h3>Bands, channels and carrier aggregation</h3>
+          <p>A spectrum chart shows every carrier your phone can hear, with each SIM in its own colour. Below it: band, EARFCN or NR-ARFCN, PCI, frequency, bandwidth, and whether carriers are aggregated or 5G is anchored on LTE.</p>
+          <ul class="src" aria-label="Technologies"><li>5G NR (SA and NSA)</li><li>LTE and LTE-A</li><li>3G UMTS</li><li>2G GSM</li></ul>
+          <div class="mob"><div class="phone"><img src="assets/bands-360.webp" srcset="assets/bands-360.webp 360w, assets/bands-720.webp 720w" sizes="230px" width="360" height="720" alt="Spectrum chart with peaks for both SIMs and the serving cell's band, EARFCN and PCI" loading="lazy"></div></div>
+        </li>
+        <li class="st" data-n="3">
+          <h3>WiFi analyzer</h3>
+          <p>See every nearby network as a curve on its real channel width, labelled with a distance estimate. Switch between 2.4, 5 and 6 GHz, follow strength over time, and let CellSight suggest the least crowded channel for your router.</p>
+          <div class="mob"><div class="phone"><img src="assets/wifi-360.webp" srcset="assets/wifi-360.webp 360w, assets/wifi-720.webp 720w" sizes="230px" width="360" height="720" alt="WiFi channel graph on 2.4 GHz with nine networks and their estimated distances" loading="lazy"></div></div>
+        </li>
+        <li class="st" data-n="4">
+          <h3>Signal finder</h3>
+          <p>Walk around with your phone like a metal detector. It beeps and vibrates faster as the signal gets stronger, the screen tints green when you are improving and red when you are losing it, and it remembers the best reading so far.</p>
+          <p class="muted">Ideal for placing a 4G/5G router or finding the one spot in the house with signal.</p>
+          <div class="mob"><div class="phone"><img src="assets/finder-360.webp" srcset="assets/finder-360.webp 360w, assets/finder-720.webp 720w" sizes="230px" width="360" height="720" alt="Signal finder with a large dial, the trend and the best reading so far" loading="lazy"></div></div>
+        </li>
+        <li class="st" data-n="5">
+          <h3>History you can scroll back through</h3>
+          <p>Turn on background logging for SIM 1, SIM 2 and WiFi, in any combination. Charts show the last ten minutes and scroll back through the past few hours, with each band or cell change marked on the line. Export to CSV or JSON any time.</p>
+          <div class="mob"><div class="phone"><img src="assets/history-360.webp" srcset="assets/history-360.webp 360w, assets/history-720.webp 720w" sizes="230px" width="360" height="720" alt="History chart of RSRP over ten minutes with a PCI change marked" loading="lazy"></div></div>
+        </li>
+        <li class="st" data-n="6">
+          <h3>Widgets that match the app</h3>
+          <p>A dual SIM widget (4×1) and cell and WiFi widgets (2×1) put band and signal on your home screen, in the same soft style as the app, in light or dark.</p>
+          <div class="mob"><div class="phone"><img src="assets/widgets-360.webp" srcset="assets/widgets-360.webp 360w, assets/widgets-720.webp 720w" sizes="230px" width="360" height="720" alt="Home screen with the cell, WiFi and dual SIM widgets" loading="lazy"></div></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="features" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Features</p>
+      <h2 id="h-feat" class="rv">Made for router tweakers and network engineers.</h2>
+      <p class="lead rv">And just as useful if you only want to know why your calls drop in the kitchen.</p>
+    </div>
+    <div class="grid">
+      <div class="card rip rvs"><span class="ico"><span class="ms" aria-hidden="true">sim_card</span></span><h3>True dual SIM</h3><p>Both lines measured at once, each with its own carrier, band, channel and signal. Not just the SIM that carries data.</p></div>
+      <div class="card rip rvs" style="--d:.05s"><span class="ico"><span class="ms" aria-hidden="true">cell_tower</span></span><h3>Serving and neighbour cells</h3><p>PCI, eNB ID, cell ID, TAC and timing advance for the serving cell, plus neighbours sorted strongest first.</p></div>
+      <div class="card rip rvs" style="--d:.1s"><span class="ico"><span class="ms" aria-hidden="true">query_stats</span></span><h3>Every metric explained</h3><p>Tap RSRP, RSRQ, SINR or CQI to learn what it means and what a good value looks like.</p></div>
+      <div class="card rip rvs"><span class="ico"><span class="ms" aria-hidden="true">wifi_find</span></span><h3>Best WiFi channel</h3><p>Channels rated by how crowded they are on each band, so you know what to set on your router.</p></div>
+      <div class="card rip rvs" style="--d:.05s"><span class="ico"><span class="ms" aria-hidden="true">speed</span></span><h3>Speed test, free servers</h3><p>Ping, download and upload against Cloudflare's nearest edge, or LibreSpeed servers in London, Frankfurt, Amsterdam, New York, Atlanta and Los Angeles.</p></div>
+      <div class="card rip rvs" style="--d:.1s"><span class="ico"><span class="ms" aria-hidden="true">tune</span></span><h3>Channel lookup and band advice</h3><p>Turn any EARFCN, NR-ARFCN, UARFCN or ARFCN into frequency and band, offline, and see which band is strongest to lock your router to.</p></div>
+      <div class="card rip rvs"><span class="ico"><span class="ms" aria-hidden="true">notifications</span></span><h3>Notification readout</h3><p>While logging, the notification shows the live signal of each SIM, so you can watch it from any app.</p></div>
+      <div class="card rip rvs" style="--d:.05s"><span class="ico"><span class="ms" aria-hidden="true">download</span></span><h3>Export your data</h3><p>Every logged reading exports to CSV or JSON, with source, band, channel and signal values, ready for a spreadsheet.</p></div>
+      <div class="card rip rvs" style="--d:.1s"><span class="ico"><span class="ms" aria-hidden="true">language</span></span><h3>Ten languages</h3><p>English, Sinhala, Hindi, Chinese, Spanish, Arabic, French, Portuguese, Russian and Japanese, with right-to-left layout for Arabic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s band" id="zones" aria-labelledby="h-zones">
+  <div class="wrap bd">
+    <div>
+      <p class="eyebrow rv">Signal guide</p>
+      <h2 id="h-zones" class="rv">What does −95 dBm actually mean?</h2>
+      <p class="lead rv">CellSight colours LTE and 5G signal (RSRP) in five zones. Closer to zero is stronger: −80 dBm is far better than −110 dBm. Drag the slider to see where a reading falls.</p>
+      <div class="zones rv" id="zonesBox" role="group" aria-label="Signal strength zones">
+        <h3>RSRP zones used in the app</h3>
+        <div class="zone" data-min="-85" style="--c:var(--z1)"><i></i><b>Excellent</b><span class="num">above −85 dBm</span><p>Full speed. Video calls and streaming without a hitch.</p></div>
+        <div class="zone" data-min="-95" style="--c:var(--z2)"><i></i><b>Good</b><span class="num">−85 to −95</span><p>Reliable. Most people never notice a problem here.</p></div>
+        <div class="zone" data-min="-105" style="--c:var(--z3)"><i></i><b>Fair</b><span class="num">−95 to −105</span><p>Works, but speeds drop indoors and at busy times.</p></div>
+        <div class="zone" data-min="-115" style="--c:var(--z4)"><i></i><b>Poor</b><span class="num">−105 to −115</span><p>Slow data and dropped calls are likely. Try the signal finder.</p></div>
+        <div class="zone" data-min="-999" style="--c:var(--z5)"><i></i><b>Very poor</b><span class="num">below −115</span><p>On the edge of coverage. A window, a higher floor or an outdoor antenna helps.</p></div>
+        <div class="try">
+          <label for="rsrp">Try a reading <output id="rsrpOut" class="num" for="rsrp">−95 dBm</output></label>
+          <input id="rsrp" type="range" min="-130" max="-60" step="1" value="-95">
+        </div>
+      </div>
+    </div>
+    <div class="duo rvs" style="--d:.1s">
+      <div class="phone a"><img src="assets/signal-360.webp" srcset="assets/signal-360.webp 360w, assets/signal-720.webp 720w" sizes="220px" width="360" height="720" alt="Signal dial in the good zone at -85 dBm" loading="lazy"></div>
+      <div class="phone b"><img src="assets/finder-360.webp" srcset="assets/finder-360.webp 360w, assets/finder-720.webp 720w" sizes="220px" width="360" height="720" alt="Signal finder showing band, frequency, bandwidth, EARFCN and PCI" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="privacy" aria-labelledby="h-priv">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Privacy</p>
+      <h2 id="h-priv" class="rv">Your readings never leave your phone.</h2>
+      <p class="lead rv">CellSight has no accounts and no server of ours. Here is what that means in practice.</p>
+    </div>
+    <div class="trust">
+      <div class="card rip rvs"><span class="ico"><span class="ms" aria-hidden="true">no_accounts</span></span><h3>No account, no cloud</h3><p>There is no sign-in, and no server of ours receives your signal readings, history, location or WiFi list.</p></div>
+      <div class="card rip rvs" style="--d:.05s"><span class="ico"><span class="ms" aria-hidden="true">location_on</span></span><h3>Why it asks for location</h3><p>Android only shows cell and WiFi details to apps with location permission. CellSight uses it on your phone to read them, and asks only when a screen needs it.</p></div>
+      <div class="card rip rvs" style="--d:.1s"><span class="ico"><span class="ms" aria-hidden="true">history</span></span><h3>History stays with you</h3><p>Logged readings are stored only in the app's on-device database. Clear them from History any time, or export them yourself.</p></div>
+    </div>
+    <div class="net rv">
+      <h3>The honest note about ads</h3>
+      <p>CellSight is free because it shows one small banner ad through Google AdMob. To serve it, Google's SDK collects some technical data on its own, such as an advertising identifier, under Google's privacy policy. We add no analytics or tracking of our own, and we never sell your information.</p>
+      <p>Prefer no ads? A one-time "Remove ads" purchase through Google Play takes the banner away for good. No subscription, and every feature stays free either way.</p>
+      <a class="btn tonal rip" href="privacy.html">Read the full privacy policy<span class="ms" aria-hidden="true">arrow_outward</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">FAQ</p>
+      <h2 id="h-faq" class="rv">Questions, answered plainly.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Is CellSight free?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes. Every feature is free and the app shows a small banner ad. If you would rather not see it, the optional "Remove ads" purchase is a one-time payment through Google Play, not a subscription.</p></div></details>
+      <details><summary>Why does it need location and phone permission?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Android only gives apps cell tower details (band, channel, signal) and nearby WiFi networks if they hold location permission, and per-SIM details need phone permission. CellSight reads them on your phone and never uploads them. Each permission is asked only when a screen needs it, with an explanation first.</p></div></details>
+      <details><summary>Does it need root?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>No. Everything uses the standard Android APIs. What you see depends on what your phone's modem reports; some phones hide values such as CQI or neighbour cells.</p></div></details>
+      <details><summary>Can it lock my phone to a band?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>No app can lock bands on a normal, unrooted phone. CellSight shows which band is strongest where you are, so you can set band locking on a 4G/5G router or in your phone's hidden settings if it offers them.</p></div></details>
+      <details><summary>Does background logging drain the battery?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Logging is off until you turn it on in Settings, and you choose how often it records (every 1, 5 or 10 seconds) and which of SIM 1, SIM 2 and WiFi it covers. A notification shows while it runs, so it is never hidden.</p></div></details>
+      <details><summary>Where do speed tests run?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>On free public servers: Cloudflare's nearest edge by default, or LibreSpeed servers hosted by Clouvider in London, Frankfurt, Amsterdam, New York, Atlanta and Los Angeles. Pick one in the Tools tab. Results are stored only on your phone.</p></div></details>
+      <details><summary>Which phones are supported?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Android 8.0 and above, on phones and tablets with a SIM or WiFi. Dual SIM phones, including eSIM, show both lines. Get it on <a href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener">Google Play</a>.</p></div></details>
+      <details><summary>Who makes it?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>CellSight is built and published by <a href="/">Prathieshna Vekneswaran</a>, an individual developer based in Sri Lanka. Questions and feature requests are welcome at <a href="mailto:prathieshnav@gmail.com">prathieshnav@gmail.com</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="h-final">
+  <div class="wrap">
+    <div class="cbox rvs">
+      <svg class="waves" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="50" cy="50" r="16"/><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="44"/></g></svg>
+      <div>
+        <h2 id="h-final">Find out why the signal drops.</h2>
+        <p>Install CellSight and see your band, channel and signal for every SIM in seconds. Free, with no account.</p>
+        <div class="cta">
+          <a class="btn white rip" href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">play_arrow</span>Get it on Google Play</a>
+          <a class="btn ghost rip" href="privacy.html">Privacy policy</a>
+        </div>
+      </div>
+      <img class="ic" src="assets/icon-512.webp" width="512" height="512" alt="CellSight app icon: blue signal bars and a WiFi symbol on a soft white disc" loading="lazy">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/icon-192.webp" width="30" height="30" alt="">CellSight</a>
+    <ul aria-label="Footer">
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="mailto:prathieshnav@gmail.com">Contact</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener">Google Play</a></li>
+      <li><a href="/">Back to portfolio</a></li>
+    </ul>
+    <p class="legal">&copy; 2026 Prathieshna Vekneswaran. CellSight is an independent app and is not affiliated with any mobile network operator. Signal values come from your phone's modem and can differ between devices. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  /* header shadow + reading progress */
+  var h=$('#top'),rp=$('#rp'),ticking=false;
+  function onScroll(){
+    h.classList.toggle('scrolled',scrollY>6);
+    var m=document.documentElement.scrollHeight-innerHeight;
+    rp.style.transform='scaleX('+(m>0?Math.min(1,scrollY/m):0)+')';
+    ticking=false;
+  }
+  onScroll();
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+
+  /* reveal on scroll */
+  var rvEls=$$('.rv,.rvs');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    rvEls.forEach(function(e){io.observe(e)});
+    setTimeout(function(){rvEls.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},60);
+    setTimeout(function(){rvEls.forEach(function(e){e.classList.add('in')})},5000);
+  }else rvEls.forEach(function(e){e.classList.add('in')});
+
+  /* sticky tour: step activation drives the phone */
+  var steps=$$('#rail .st'),pimgs=$$('#hwPhone img'),rail=$('#rail');
+  function setStep(i){
+    steps.forEach(function(s,k){s.classList.toggle('act',k===i)});
+    pimgs.forEach(function(m,k){m.classList.toggle('on',k===i)});
+    rail.style.setProperty('--p',steps.length>1?(i/(steps.length-1)).toFixed(3):0);
+  }
+  setStep(0);
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setStep(steps.indexOf(e.target))})},{rootMargin:'-42% 0px -50% 0px'});
+    steps.forEach(function(s){so.observe(s)});
+  }
+
+  /* signal zones: colour + slider */
+  var zones=$$('#zonesBox .zone'),cols={};
+  function zoneFor(v){for(var i=0;i<zones.length;i++){if(v>+zones[i].dataset.min)return zones[i]}return zones[zones.length-1]}
+  function colorFor(v){return getComputedStyle(zoneFor(v)).getPropertyValue('--c')}
+  var rs=$('#rsrp'),ro=$('#rsrpOut');
+  function showReading(){var v=+rs.value;ro.textContent=String(v).replace('-','−')+' dBm';zones.forEach(function(z){z.classList.toggle('hl',z===zoneFor(v))})}
+  rs.addEventListener('input',showReading);showReading();
+
+  /* hero: live-looking dual SIM readout + rotating screens */
+  var v1=$('#v1'),v2=$('#v2'),v3=$('#v3'),b1=$('#b1'),b2=$('#b2');
+  var s={a:-89,b:-97,w:-42};
+  function frac(v){return Math.max(0,Math.min(1,(v+125)/55))}
+  function paint(){
+    v1.firstChild.nodeValue=String(s.a).replace('-','−');v2.firstChild.nodeValue=String(s.b).replace('-','−');
+    v3.textContent=String(s.w).replace('-','−')+' dBm';
+    v1.style.color=colorFor(s.a);v2.style.color=colorFor(s.b);
+    b1.style.transform='scaleX('+frac(s.a)+')';b2.style.transform='scaleX('+frac(s.b)+')';
+  }
+  function walk(v,lo,hi){return Math.max(lo,Math.min(hi,v+Math.round((Math.random()-.5)*4)))}
+  paint();
+  var shots=$$('#stage .phone img'),si=0,timer=null,playing=true,visible=true,ticks=0;
+  function tick(){
+    s.a=walk(s.a,-98,-82);s.b=walk(s.b,-108,-90);s.w=walk(s.w,-50,-38);paint();
+    if(++ticks%4===0){si=(si+1)%shots.length;shots.forEach(function(m,k){m.classList.toggle('on',k===si)})}
+  }
+  function play(){if(!timer&&playing&&visible)timer=setInterval(tick,1000)}
+  function stop(){clearInterval(timer);timer=null}
+  var btn=$('#gPlay');
+  if(!reduce){
+    btn.addEventListener('click',function(){
+      playing=!playing;btn.setAttribute('aria-pressed',String(!playing));
+      btn.setAttribute('aria-label',playing?'Pause animation':'Play animation');
+      btn.firstElementChild.textContent=playing?'pause':'play_arrow';
+      playing?play():stop();
+    });
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){visible=es[0].isIntersecting;visible?play():stop()}).observe($('#stage'));
+    play();
+  }
+
+  /* ripple on press */
+  document.addEventListener('pointerdown',function(e){
+    if(reduce)return;var t=e.target.closest&&e.target.closest('.rip');if(!t)return;
+    var r=t.getBoundingClientRect(),sz=Math.max(r.width,r.height)*2,sp=document.createElement('span');
+    sp.className='ripple';sp.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(e.clientX-r.left-sz/2)+'px;top:'+(e.clientY-r.top-sz/2)+'px';
+    t.appendChild(sp);sp.addEventListener('animationend',function(){sp.remove()});
+  });
+})();
+</script>
+</body>
+</html>

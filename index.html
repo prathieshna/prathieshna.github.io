@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/prathieshna.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=android,api,architecture,arrow_outward,build,calculate,code,design_services,devices,groups,handyman,lightbulb,location_on,mail,menu_book,play_arrow,rocket_launch,schedule,school,shield,tv,verified,workspace_premium&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&icon_names=android,api,architecture,arrow_outward,build,calculate,cell_tower,code,design_services,devices,groups,handyman,lightbulb,location_on,mail,menu_book,play_arrow,rocket_launch,schedule,school,shield,tv,verified,workspace_premium&display=block" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Prathieshna Vekneswaran","jobTitle":"Mobile Technical Lead","url":"https://prathieshna.github.io/","sameAs":["https://github.com/prathieshna","https://www.linkedin.com/in/prathieshna"],"address":{"@type":"PostalAddress","addressLocality":"Dehiwala","addressCountry":"LK"},"alumniOf":"University of Westminster","knowsAbout":["Android","Kotlin","Jetpack Compose","Flutter","React Native"]}
@@ -166,12 +166,13 @@ h2{font-weight:700;font-size:clamp(34px,4.6vw,60px);line-height:1.04;letter-spac
 .links a.gp .ms{font-size:20px}
 .links a.gp:hover{background:var(--acc);color:#fff;border-color:var(--acc);box-shadow:0 6px 16px -8px var(--acc)}
 .links a.gp:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.proj.blue .gp{--acc:var(--blue)}.proj.green .gp{--acc:var(--green)}.proj.yellow .gp{--acc:#7a5900}
+.proj.blue .gp{--acc:var(--blue)}.proj.purple .gp{--acc:var(--purple)}.proj.green .gp{--acc:var(--green)}.proj.yellow .gp{--acc:#7a5900}
 .devices{position:relative;aspect-ratio:1.18;max-width:520px;width:100%;justify-self:center}
 .devices .tv{position:absolute;left:0;top:6%;width:84%;border-radius:18px;border:6px solid #14161a;box-shadow:0 30px 50px -24px rgba(0,0,0,.45)}
 .devices .ph{position:absolute;right:0;bottom:0;width:30%;border-radius:20px;border:4px solid #14161a;box-shadow:0 26px 40px -18px rgba(0,0,0,.5);transition:transform .6s var(--spring)}
 .proj:hover .devices .ph{transform:translateY(-8px) rotate(-2deg)}
 .proj.big.blue{background:var(--blue-c);color:var(--blue-on)}
+.proj.big.purple{background:var(--purple-c);color:var(--purple-on)}
 .proj.blue .ico{color:#fff}
 .devices.duo{aspect-ratio:1.18}
 .devices.duo .ph{width:38%}
@@ -323,7 +324,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--on);text-decoration:und
   <div class="wrap">
     <p class="eyebrow rv">Selected work</p>
     <h2 class="rv">Products I designed, built and shipped.</h2>
-    <p class="sub rv">Four apps I own end to end, from the first commit to the store listing.</p>
+    <p class="sub rv">Five apps I own end to end, from the first commit to the store listing.</p>
     <div class="work">
 
       <article class="proj big rv">
@@ -376,6 +377,22 @@ footer a{text-decoration:none}footer a:hover{color:var(--on);text-decoration:und
         <p class="d">A step-by-step estimator for Sri Lankan personal income tax. Plain-English questions lead to a line-by-line breakdown for every Year of Assessment from 2018/19 to 2026/27, including residency relief and deductions.</p>
         <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li><li>Hilt</li><li>AdMob</li></ul>
         <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=lk.prathieshna.taxgenie" target="_blank" rel="noopener"><span class="ms">play_arrow</span>Google Play</a><a href="/taxgenie/">Visit the site<span class="ms">arrow_outward</span></a><a href="/taxgenie/privacy.html">Privacy policy</a></div>
+      </article>
+
+      <article class="proj big purple rv" style="--d:.03s">
+        <svg class="bgshape" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-burst"/></svg>
+        <div>
+          <span class="ico"><svg viewBox="0 0 100 100" style="color:var(--purple)"><use href="#s-clover"/></svg><span class="ms">cell_tower</span></span>
+          <h3>CellSight</h3>
+          <p class="plat">Android</p>
+          <p class="d">A 5G, LTE and WiFi signal analyzer. Band, channel and signal for both SIMs side by side, a WiFi channel graph, a signal finder that beeps like a metal detector, speed tests on free servers and soft home screen widgets. Readings never leave the phone.</p>
+          <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Telephony APIs</li><li>Glance widgets</li><li>Room</li><li>Play Billing</li></ul>
+          <div class="links"><a class="gp" href="https://play.google.com/store/apps/details?id=com.prathieshna.cellsight" target="_blank" rel="noopener"><span class="ms">play_arrow</span>Google Play</a><a href="/cellsight/">Visit the site<span class="ms">arrow_outward</span></a><a href="/cellsight/privacy.html">Privacy policy</a></div>
+        </div>
+        <div class="devices duo">
+          <img class="ph p2" src="/cellsight/assets/wifi-720.webp" width="720" height="1440" alt="CellSight WiFi channel graph with nearby networks and distance estimates" loading="lazy">
+          <img class="ph p1" src="/cellsight/assets/signal-720.webp" width="720" height="1440" alt="CellSight signal dial reading -85 dBm on LTE band 3" loading="lazy">
+        </div>
       </article>
 
     </div>
@@ -525,6 +542,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--on);text-decoration:und
       <li><a href="/provolog/privacy.html">ProvoLog privacy policy</a></li>
       <li><a href="/taxgenie/">Tax Genie</a></li>
       <li><a href="/taxgenie/privacy.html">Tax Genie privacy policy</a></li>
+      <li><a href="/cellsight/">CellSight</a></li>
+      <li><a href="/cellsight/privacy.html">CellSight privacy policy</a></li>
     </ul>
   </div>
 </footer>
