@@ -121,7 +121,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
   <header class="doc-head">
     <span class="eyebrow">Privacy Policy</span>
     <h1>CellSight</h1>
-    <p class="meta"><strong>Effective &amp; last updated:</strong> November 2, 2026</p>
+    <p class="meta"><strong>Effective &amp; last updated:</strong> December 13, 2026</p>
     <p class="meta"><strong>Developer:</strong> Prathieshna Vekneswaran, an individual developer based in Sri Lanka</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:prathieshnav@gmail.com">prathieshnav@gmail.com</a></p>
   </header>
@@ -132,7 +132,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li>CellSight reads mobile-network and WiFi details from your phone to show signal strength. Those readings, your history and your location never leave your device. We run no server and have no accounts.</li>
       <li>The speed test sends test data to a public speed-test server you choose (Cloudflare or a LibreSpeed server). Like any website, that server sees your IP address.</li>
       <li>We show one banner ad through Google AdMob. Google's SDK collects some technical data (such as an advertising identifier) on its own. We add no analytics or tracking of our own.</li>
-      <li>"Remove ads" is a one-time purchase handled entirely by Google Play. We never see your payment details.</li>
+      <li>"CellSight Pro" (no ads plus the Pro tools) is a one-time purchase handled entirely by Google Play. We never see your payment details.</li>
       <li>We don't sell your information. If you're in California or the EU/UK, see the sections below for your specific rights.</li>
     </ul>
   </div>
@@ -160,7 +160,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
 
   <section id="scope">
     <h2>1. Scope of this policy</h2>
-    <p>This policy covers the CellSight Android application ("the App"), developed and published by an individual developer ("we," "us"). The App is a signal strength meter and analyzer: it shows details of the mobile networks (5G, LTE, 3G, 2G) and WiFi networks your phone can see, logs them if you ask it to, runs speed tests, and shows home screen widgets. It does not require you to register or log in.</p>
+    <p>This policy covers the CellSight Android application ("the App"), developed and published by an individual developer ("we," "us"). The App is a signal strength meter and analyzer: it shows details of the mobile networks (5G, LTE, 3G, 2G) and WiFi networks your phone can see, logs them if you ask it to, builds coverage maps of the rooms you draw, compares spots, runs speed tests, and shows home screen widgets. It does not require you to register or log in.</p>
   </section>
 
   <section id="device">
@@ -170,6 +170,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <tr><th>Data</th><th>Used for</th></tr>
       <tr><td>Mobile network details per SIM: carrier name, network type, band, channel (EARFCN / NR-ARFCN), PCI, cell and area identifiers, signal values (RSRP, RSRQ, SINR, CQI), neighbour cells</td><td>Signal screen, spectrum chart, signal finder, widgets, notification readout, history</td></tr>
       <tr><td>Nearby WiFi networks: name (SSID), BSSID, channel, signal, security type; and the connected network's link speed</td><td>WiFi analyzer, channel rating, WiFi widget, history</td></tr>
+      <tr><td>Coverage maps you create: place, floor and room names and shapes, the access points and mesh nodes you mark, and the signal measured at each spot you tap (a position on your own drawing, not a GPS location)</td><td>Coverage map, heatmap and compare spots</td></tr>
       <tr><td>Speed test results with the network type and signal at the time</td><td>Tools screen and its last-result display</td></tr>
       <tr><td>Your settings (theme, language, logging sources and interval, speed-test server)</td><td>Remembering your choices</td></tr>
     </table>
@@ -226,7 +227,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
 
   <section id="purchases">
     <h2>7. Purchases (Google Play Billing)</h2>
-    <p>"Remove ads" is an optional one-time, non-consumable purchase processed by Google Play under <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener">Google Payments' privacy notice</a>. The App receives only whether you own it, never your name, email, card or payment details. Ownership is cached on your device so ads stay hidden when you're offline.</p>
+    <p>"CellSight Pro" (product listed in Google Play under its original "Remove ads" id) is an optional one-time, non-consumable purchase processed by Google Play under <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener">Google Payments' privacy notice</a>. The App receives only whether you own it, never your name, email, card or payment details. Ownership is cached on your device so ads stay hidden and the Pro tools stay unlocked when you're offline.</p>
   </section>
 
   <section id="sharing">
@@ -240,9 +241,10 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
 
   <section id="retention">
     <h2>9. Data retention, deletion &amp; security</h2>
-    <p>Since we don't operate a server that stores your data, there is no central database of user information for us to retain, secure, or be breached. Logged readings and speed-test results live only in the App's private storage on your device, protected by your device's own security, until you delete them.</p>
+    <p>Since we don't operate a server that stores your data, there is no central database of user information for us to retain, secure, or be breached. Logged readings, coverage maps and speed-test results live only in the App's private storage on your device, protected by your device's own security, until you delete them.</p>
     <ul>
       <li>Delete your signal history any time from the History screen (the delete button).</li>
+      <li>Delete a place, floor, room or measured spot from the coverage map's own menus.</li>
       <li>Clearing the App's data in Android settings, or uninstalling it, removes everything it stored.</li>
       <li>CSV/JSON exports are files you create and share yourself; they are under your control.</li>
     </ul>
@@ -251,7 +253,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
   <section id="choices">
     <h2>10. Your choices &amp; how to opt out</h2>
     <ul>
-      <li><strong>Remove ads entirely:</strong> buy the one-time "Remove ads" option in Settings.</li>
+      <li><strong>Remove ads entirely:</strong> buy the one-time "CellSight Pro" option in Settings.</li>
       <li><strong>On Android:</strong> Settings → Privacy (or Google) → Ads → turn off "Personalized ads," or, on Android 12+, delete your advertising ID entirely.</li>
       <li><strong>Via your Google Account:</strong> visit <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> to control ad personalization.</li>
       <li><strong>Industry opt-outs:</strong> <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a> (US) and <a href="https://www.youronlinechoices.eu" target="_blank" rel="noopener">youronlinechoices.eu</a> (EU).</li>
