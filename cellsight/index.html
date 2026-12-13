@@ -193,7 +193,7 @@ section.s{padding:clamp(56px,8vw,112px) 0}
 
 /* tour: sticky phone */
 .how{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,96px);align-items:start}
-.how .sticky{position:sticky;top:50vh;transform:translateY(-50%);display:flex;justify-content:center}
+.how .sticky{position:sticky;top:max(96px, calc(50vh - 280px));display:flex;justify-content:center}
 .how .phone{width:min(100%,280px)}
 .how .phone img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);opacity:0;transform:scale(1.03);transition:opacity .5s var(--emph),transform .7s var(--emph)}
 .how .phone img.on{opacity:1;transform:none}
