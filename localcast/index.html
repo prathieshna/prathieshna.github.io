@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LocalCast: digital signage app for Android TV</title>
-<meta name="description" content="Turn any Android TV or Google TV into a menu board, queue screen, timer or teleprompter. Run it from your phone. No account, no cloud, nothing leaves your Wi-Fi.">
+<title>LocalCast: digital signage app for Android TV and Google TV</title>
+<meta property="og:image" content="https://prathieshna.github.io/localcast/assets/og/app.jpg">
+<meta name="robots" content="max-image-preview:large">
+<meta name="description" content="Turn an Android TV into a menu board, queue display, timer or teleprompter. Run it from your phone over your own Wi-Fi. No account, no cloud, no monthly fee.">
 <link rel="canonical" href="https://prathieshna.github.io/localcast/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://prathieshna.github.io/localcast/">
@@ -21,7 +23,7 @@
 <style>
 :root{
   --ink:#14120F; --paper:#F4EFE4; --card:#FBF8F1; --line:#D9D1BE; --dim:#665F52;
-  --ember:#E5440C; --ember-bright:#FF5A1F; --sun:#FFC83D; --navy:#12355B; --lagoon:#36E0B8; --night:#0B0C10;
+  --ember:#C93A08; --ember-bright:#FF5A1F; --sun:#FFC83D; --navy:#12355B; --lagoon:#36E0B8; --night:#0B0C10;
   --font:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
   --gutter:clamp(18px,4vw,56px);
   --ease:cubic-bezier(.2,0,0,1);
@@ -48,7 +50,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .links a{text-decoration:none;opacity:.75;transition:opacity .2s}.links a:hover{opacity:1}
 .btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:15px 26px;font:600 17px/1 var(--font);text-decoration:none;border:2px solid transparent;transition:transform .25s var(--ease),background .2s,color .2s;white-space:nowrap}
 .btn:active{transform:scale(.97)}
-.btn.primary{background:var(--ember);color:#fff}.btn.primary:hover{background:#c93a08}
+.btn.primary{background:var(--ember);color:#fff}.btn.primary:hover{background:#b23206}
 .btn.dark{background:var(--ink);color:var(--paper)}.btn.dark:hover{background:#2a2620}
 .btn.line{border-color:var(--ink)}.btn.line:hover{background:var(--ink);color:var(--paper)}
 .btn svg{width:22px;height:22px}
@@ -326,7 +328,7 @@ footer small{display:block;margin-top:10px;font-size:13px;opacity:.8;max-width:6
 .gc svg{display:block;width:100%;height:auto;background:var(--gt);color:var(--go)}.gc span{padding:16px 18px 20px}.gc em{font-style:normal;font-size:14px;font-weight:600;display:block;margin-bottom:4px}.gc b{font-size:19px;line-height:1.25;font-weight:600;display:block}.gc:hover b{text-decoration:underline;text-underline-offset:3px}.gc:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 @media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.gg{grid-template-columns:1fr}}
 .gwrap{--gt:#ffdccf;--go:#3a0b00;--gb:var(--card,#fff);--gf:var(--ink,#1f1f1f);--gl:var(--line,var(--outline-variant,#d9dce3))}</style>
-<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Make one screen do more for the people in the room.</p><ul class="gg"><li><a class="gc" href="/localcast/make-waiting-feel-shorter.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="206" y="30" width="120" height="76" rx="10"/><path d="M238 68h56M250 122h32" /><circle cx="84" cy="86" r="12" opacity=".35"/><path d="M70 138a14 14 0 0 1 28 0" opacity=".35"/><circle cx="124" cy="86" r="12" opacity=".35"/><path d="M110 138a14 14 0 0 1 28 0" opacity=".35"/><circle cx="164" cy="86" r="12" /><path d="M150 138a14 14 0 0 1 28 0" /></g></svg><span><em>The science</em><b>How to make waiting feel shorter</b></span></a></li><li><a class="gc" href="/localcast/tv-menu-text-size.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="96" y="28" width="208" height="112" rx="14"/><path d="M122 112l24 -58 24 58M131 92h30" /><path d="M196 112l13 -32 13 32M201 101h16" /><path d="M246 112l7 -18 7 18" opacity=".35"/></g></svg><span><em>Calculator</em><b>How big should text be on a TV menu or sign?</b></span></a></li><li><a class="gc" href="/localcast/teleprompter-speaking-speed.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="120" y="26" width="160" height="92" rx="12"/><path d="M146 54h108" /><path d="M146 74h84M146 94h96" opacity=".35"/><path d="M200 118v26M170 144h60" /></g></svg><span><em>Calculator</em><b>How to use a TV as a teleprompter and sound natural</b></span></a></li></ul></section><!-- /guides -->
+<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Make one screen do more for the people in the room.</p><ul class="gg"><li><a class="gc" href="/localcast/make-waiting-feel-shorter.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="206" y="30" width="120" height="76" rx="10"/><path d="M238 68h56M250 122h32" /><circle cx="84" cy="86" r="12" opacity=".35"/><path d="M70 138a14 14 0 0 1 28 0" opacity=".35"/><circle cx="124" cy="86" r="12" opacity=".35"/><path d="M110 138a14 14 0 0 1 28 0" opacity=".35"/><circle cx="164" cy="86" r="12" /><path d="M150 138a14 14 0 0 1 28 0" /></g></svg><span><em>The science</em><b>How to make waiting feel shorter</b></span></a></li><li><a class="gc" href="/localcast/tv-menu-text-size.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="96" y="28" width="208" height="112" rx="14"/><path d="M122 112l24 -58 24 58M131 92h30" /><path d="M196 112l13 -32 13 32M201 101h16" /><path d="M246 112l7 -18 7 18" opacity=".35"/></g></svg><span><em>Calculator</em><b>How big should text be on a TV menu or sign?</b></span></a></li><li><a class="gc" href="/localcast/teleprompter-speaking-speed.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="120" y="26" width="160" height="92" rx="12"/><path d="M146 54h108" /><path d="M146 74h84M146 94h96" opacity=".35"/><path d="M200 118v26M170 144h60" /></g></svg><span><em>Calculator</em><b>How to use a TV as a teleprompter and sound natural</b></span></a></li><li><a class="gc" href="/localcast/turn-tv-into-digital-sign.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="104" y="26" width="192" height="100" rx="12"/><path d="M132 56h76M132 80h52M170 146h60" /><path d="M236 98l18 -34 18 34z" opacity=".35"/></g></svg><span><em>How to</em><b>How to turn a TV into a digital sign</b></span></a></li></ul></section><!-- /guides -->
 <footer>
   <div class="wrap">
     <div>
