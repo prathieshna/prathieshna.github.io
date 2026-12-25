@@ -323,7 +323,6 @@ footer.site .brand{font-size:18px}
   .g-live i{animation:none}
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
-.guides{padding:48px 0}.guides h2{font-size:28px;margin:0 0 12px}.guides ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}.guides a{color:var(--on-surface);display:inline-block;padding:8px 0;font-weight:500;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -596,10 +595,14 @@ footer.site .brand{font-size:18px}
   </div>
 </section>
 
-<nav class="guides" aria-labelledby="h-guides"><div class="wrap"><h2 id="h-guides">Free guides</h2><ul>
-    <li><a href="what-is-good-signal-strength.html">What is a good signal strength in dBm?</a></li>
-    <li><a href="best-place-for-4g-5g-router.html">How to find the best place for a 4G or 5G router</a></li>
-</ul></div></nav>
+<!-- guides --><style>/* guide cards, also used on app pages */
+.gwrap{max-width:1180px;margin:0 auto;padding:56px clamp(20px,4vw,44px)}.gwrap h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}.gwrap>p{margin:0 0 22px;font-size:18px}
+.gg{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gg li{margin:0;display:flex}
+.gc{display:flex;flex-direction:column;width:100%;border-radius:26px;overflow:hidden;text-decoration:none!important;background:var(--gb,#eef1f7);color:var(--gf,#1f1f1f)!important;border:1px solid var(--gl,transparent)}
+.gc svg{display:block;width:100%;height:auto;background:var(--gt);color:var(--go)}.gc span{padding:16px 18px 20px}.gc em{font-style:normal;font-size:14px;font-weight:600;display:block;margin-bottom:4px}.gc b{font-size:19px;line-height:1.25;font-weight:600;display:block}.gc:hover b{text-decoration:underline;text-underline-offset:3px}.gc:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.gg{grid-template-columns:1fr}}
+.gwrap{--gt:#d3e3fd;--go:#041e49;--gb:var(--card,#fff);--gf:var(--ink,#1f1f1f);--gl:var(--line,var(--outline-variant,#d9dce3))}@media(prefers-color-scheme:dark){.gwrap{--gb:var(--sc,#1d2026);--gf:var(--on-surface,#e6e8ee);--gl:var(--outline-variant,#3a3f49)}}</style>
+<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Fix weak signal, understand the numbers and avoid costly mistakes.</p><ul class="gg"><li><a class="gc" href="/cellsight/tunnel-vpn-unlimited-package-risks.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M60 130V90a50 50 0 0 1 100 0v40" /><path d="M240 130V90a50 50 0 0 1 100 0v40" /><path d="M110 104H290" stroke-dasharray="4 18"/><path d="M200 44l26 46h-52z" opacity=".35"/></g></svg><span><em>Know the risks</em><b>Cheap "unlimited internet" through a tunnel VPN: what you really risk</b></span></a></li><li><a class="gc" href="/cellsight/weak-signal-indoors.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M190 30v110M214 30v110" /><path d="M60 60q30 -26 60 0t50 0" /><path d="M60 100q30 -26 60 0t50 0" /><path d="M236 80q18 -10 36 0t36 0" opacity=".35"/></g></svg><span><em>Problem solver</em><b>Why is my mobile signal weak indoors?</b></span></a></li><li><a class="gc" href="/cellsight/best-place-for-4g-5g-router.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="150" y="96" width="100" height="36" rx="12"/><circle cx="174" cy="114" r="4" fill="currentColor" stroke="none"/><path d="M200 96V66" /><path d="M176 56a34 34 0 0 1 48 0" /><path d="M158 38a60 60 0 0 1 84 0" opacity=".35"/></g></svg><span><em>How to</em><b>How to place and align a 4G or 5G router</b></span></a></li><li><a class="gc" href="/cellsight/what-is-good-signal-strength.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M120 130V110" /><path d="M160 130V90" /><path d="M200 130V70" /><path d="M240 130V50" /><path d="M280 130V30" opacity=".35"/></g></svg><span><em>Chart</em><b>What is a good signal strength in dBm?</b></span></a></li></ul></section><!-- /guides -->
 </main>
 
 <footer class="site">

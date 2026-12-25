@@ -181,7 +181,6 @@ footer .brand{font-size:18px}
   .js .rv{opacity:1;transform:none;transition:none}
   *{transition-duration:.01ms!important}
 }
-.guides{padding:48px 0}.guides h2{font-size:28px;margin:0 0 12px}.guides ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}.guides a{color:var(--on-surface);display:inline-block;padding:8px 0;font-weight:500;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -284,10 +283,14 @@ footer .brand{font-size:18px}
   </div>
 </section>
 
-<nav class="guides" aria-labelledby="h-guides"><div class="wrap"><h2 id="h-guides">Free guides</h2><ul>
-    <li><a href="conversation-starters.html">60 conversation starters for chatting with someone new</a></li>
-    <li><a href="chat-with-strangers-safely.html">How to chat with strangers safely</a></li>
-</ul></div></nav>
+<!-- guides --><style>/* guide cards, also used on app pages */
+.gwrap{max-width:1180px;margin:0 auto;padding:56px clamp(20px,4vw,44px)}.gwrap h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}.gwrap>p{margin:0 0 22px;font-size:18px}
+.gg{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gg li{margin:0;display:flex}
+.gc{display:flex;flex-direction:column;width:100%;border-radius:26px;overflow:hidden;text-decoration:none!important;background:var(--gb,#eef1f7);color:var(--gf,#1f1f1f)!important;border:1px solid var(--gl,transparent)}
+.gc svg{display:block;width:100%;height:auto;background:var(--gt);color:var(--go)}.gc span{padding:16px 18px 20px}.gc em{font-style:normal;font-size:14px;font-weight:600;display:block;margin-bottom:4px}.gc b{font-size:19px;line-height:1.25;font-weight:600;display:block}.gc:hover b{text-decoration:underline;text-underline-offset:3px}.gc:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.gg{grid-template-columns:1fr}}
+.gwrap{--gt:#ffe08a;--go:#2b2200;--gb:var(--card,#fff);--gf:var(--ink,#1f1f1f);--gl:var(--line,var(--outline-variant,#d9dce3))}@media(prefers-color-scheme:dark){.gwrap{--gb:var(--sc,#1d2026);--gf:var(--on-surface,#e6e8ee);--gl:var(--outline-variant,#3a3f49)}}</style>
+<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Talk to someone new, safely and with less awkwardness.</p><ul class="gg"><li><a class="gc" href="/yaphop/conversation-starters.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="90" y="34" width="130" height="66" rx="22"/><rect x="190" y="82" width="120" height="58" rx="22" opacity=".45"/><circle cx="130" cy="67" r="5" fill="currentColor" stroke="none"/><circle cx="155" cy="67" r="5" fill="currentColor" stroke="none"/><circle cx="180" cy="67" r="5" fill="currentColor" stroke="none"/></g></svg><span><em>Ideas</em><b>60 conversation starters for chatting with someone new</b></span></a></li><li><a class="gc" href="/yaphop/chat-with-strangers-safely.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M200 26l56 20v40c0 34 -26 52 -56 62 -30 -10 -56 -28 -56 -62V46z" /><path d="M176 88l17 17 32 -36" /></g></svg><span><em>Stay safe</em><b>How to chat with strangers safely</b></span></a></li><li><a class="gc" href="/yaphop/why-strangers-are-easier-to-talk-to.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="140" cy="64" r="24" /><path d="M100 142a40 40 0 0 1 80 0" /><circle cx="260" cy="64" r="24" opacity=".35"/><path d="M220 142a40 40 0 0 1 80 0" opacity=".35"/><path d="M184 58h32" stroke-dasharray="1 15"/></g></svg><span><em>The science</em><b>Why it can be easier to open up to a stranger</b></span></a></li></ul></section><!-- /guides -->
 </main>
 
 <footer>

@@ -239,7 +239,6 @@ footer .brand{font-size:18px}
   .js .rv{opacity:1;transform:none;transition:none}
   *{transition-duration:.01ms!important}
 }
-.guides{padding:48px 0}.guides h2{font-size:28px;margin:0 0 12px}.guides ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}.guides a{color:var(--on-surface);display:inline-block;padding:8px 0;font-weight:500;text-underline-offset:4px}
 </style>
 </head>
 <body>
@@ -531,10 +530,14 @@ footer .brand{font-size:18px}
   </div>
 </section>
 
-<nav class="guides" aria-labelledby="h-guides"><div class="wrap"><h2 id="h-guides">Free guides</h2><ul>
-    <li><a href="check-if-a-photo-was-edited.html">How to check if a photo was edited</a></li>
-    <li><a href="site-inspection-checklist.html">Site inspection checklist and field notes template</a></li>
-</ul></div></nav>
+<!-- guides --><style>/* guide cards, also used on app pages */
+.gwrap{max-width:1180px;margin:0 auto;padding:56px clamp(20px,4vw,44px)}.gwrap h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}.gwrap>p{margin:0 0 22px;font-size:18px}
+.gg{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gg li{margin:0;display:flex}
+.gc{display:flex;flex-direction:column;width:100%;border-radius:26px;overflow:hidden;text-decoration:none!important;background:var(--gb,#eef1f7);color:var(--gf,#1f1f1f)!important;border:1px solid var(--gl,transparent)}
+.gc svg{display:block;width:100%;height:auto;background:var(--gt);color:var(--go)}.gc span{padding:16px 18px 20px}.gc em{font-style:normal;font-size:14px;font-weight:600;display:block;margin-bottom:4px}.gc b{font-size:19px;line-height:1.25;font-weight:600;display:block}.gc:hover b{text-decoration:underline;text-underline-offset:3px}.gc:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.gg{grid-template-columns:1fr}}
+.gwrap{--gt:#d3e4ff;--go:#001c38;--gb:var(--card,#fff);--gf:var(--ink,#1f1f1f);--gl:var(--line,var(--outline-variant,#d9dce3))}@media(prefers-color-scheme:dark){.gwrap{--gb:var(--sc,#1d2026);--gf:var(--on-surface,#e6e8ee);--gl:var(--outline-variant,#3a3f49)}}</style>
+<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Keep records that still make sense months later.</p><ul class="gg"><li><a class="gc" href="/provolog/check-if-a-photo-was-edited.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="120" y="36" width="130" height="100" rx="14"/><path d="M132 122l34 -40 26 28 18 -18 28 30" /><circle cx="262" cy="112" r="26" fill="var(--gt,var(--tint))"/><path d="M250 112l9 9 16 -18" /></g></svg><span><em>How to</em><b>How to check if a photo was edited</b></span></a></li><li><a class="gc" href="/provolog/site-inspection-checklist.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="140" y="26" width="120" height="122" rx="14"/><path d="M158 56l7 7 12 -14M196 56h44" /><path d="M158 88l7 7 12 -14M196 88h44" /><path d="M158 120l7 7 12 -14M196 120h44" /></g></svg><span><em>Template</em><b>Site inspection checklist and field notes template</b></span></a></li><li><a class="gc" href="/provolog/why-we-forget-details.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M80 34v104h250" opacity=".35"/><path d="M92 44C116 110 170 120 320 126" /><circle cx="92" cy="44" r="8" fill="currentColor" stroke="none"/></g></svg><span><em>The science</em><b>Why we forget details, and what good notes fix</b></span></a></li></ul></section><!-- /guides -->
 </main>
 
 <footer>
