@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="8" fill="#0B1A3B"/>
+  <!-- Q ring — tall capsule -->
+  <path fill="#F5D038" d="M15,13 L15,30 C15,36 18,39 24,39 C30,39 33,36 33,30 L33,13 C33,7 30,4 24,4 C18,4 15,7 15,13 Z"/>
+  <path fill="#0B1A3B" d="M20,14 L20,29 C20,32 21.5,34 24,34 C26.5,34 28,32 28,29 L28,14 C28,11 26.5,9 24,9 C21.5,9 20,11 20,14 Z"/>
+  <!-- Q tail stub -->
+  <path fill="#F5D038" d="M27,34 L31,38 L28,41 L24,37 Z"/>
+  <!-- Broken tail piece -->
+  <path fill="#F5D038" d="M35,41 L39,37 L43,41 C44,42 44,44 43,45 L41,47 C40,48 38,48 37,47 Z"/>
+  <!-- Shatter fragments -->
+  <path fill="#F5D038" d="M32,37 L34,35 L34,39 Z"/>
+  <path fill="#F5D038" d="M34,40 L37,38 L36,42 Z"/>
+  <path fill="#F5D038" d="M31,42 L33,44 L30,44 Z"/>
+</svg>

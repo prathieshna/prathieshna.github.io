@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quitit: break free from habits, track your journey</title>
+<meta name="description" content="Count your free days, ride out cravings, keep a private journal and see what sets you off. Free, no ads, no account.">
+<link rel="canonical" href="https://prathieshna.github.io/quitit/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFF8F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1A1A2E" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quitit">
+<meta property="og:url" content="https://prathieshna.github.io/quitit/">
+<meta property="og:title" content="Quitit: break free from habits, track your journey">
+<meta property="og:description" content="Count your free days and ride out cravings. Free, no ads, no account.">
+<meta property="og:image" content="https://prathieshna.github.io/quitit/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Quitit: quit a habit, one day at a time">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quitit: break free from habits, track your journey">
+<meta name="twitter:description" content="Free, no ads, no account.">
+<meta name="twitter:image" content="https://prathieshna.github.io/quitit/assets/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/home-540.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward,calendar_month,check,close,cloud_off,emoji_events,expand_more,favorite,local_fire_department,mail,menu_book,mood,no_accounts,phone_android,play_arrow,psychology,self_improvement,shield,spa,star,timer,trending_up,verified,volunteer_activism,workspace_premium&display=block" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quitit","applicationCategory":"HealthApplication","operatingSystem":"Android","description":"Count your free days, ride out cravings, keep a private journal, earn badges and watch your progress. No account, no cloud, no ads.","url":"https://prathieshna.github.io/quitit/","image":"https://prathieshna.github.io/quitit/assets/og.jpg","screenshot":["https://prathieshna.github.io/quitit/assets/home-540.jpg","https://prathieshna.github.io/quitit/assets/craving-540.jpg","https://prathieshna.github.io/quitit/assets/journey-540.jpg"],"author":{"@type":"Person","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"},"offers":{"@type":"Offer","name":"Quitit Free","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --primary:#C48820; --on-primary:#FFFFFF; --primary-container:#FFDEA0; --on-primary-container:#261900;
+  --secondary:#625B4E; --secondary-container:#EAE0D0; --on-secondary-container:#1E1B16;
+  --tertiary:#3F6653; --tertiary-container:#C2ECCD; --on-tertiary-container:#002112;
+  --surface:#FFF8F0; --on-surface:#1A1A2E; --on-surface-variant:#4A4458; --surface-variant:#E7E0EC;
+  --outline:#7C7670; --outline-variant:#CAC4D0;
+  --sc-low:#F5F0E8; --sc:#EFEAD2; --sc-high:#E8E3DB;
+  --bezel:#1A1A2E; --shadow:0 18px 36px -16px rgba(26,26,46,.35);
+  --font:"Google Sans Flex","Google Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(16px,4vw,48px);
+  --emph:cubic-bezier(.2,0,0,1);
+  --r-s:8px; --r-m:12px; --r-l:16px; --r-xl:24px; --r-xxl:28px;
+}
+@media(prefers-color-scheme:dark){:root{
+  --primary:#F5A623; --on-primary:#3F2E00; --primary-container:#5B4300; --on-primary-container:#FFDEA0;
+  --secondary:#CEC5B4; --secondary-container:#4A4335; --on-secondary-container:#EAE0D0;
+  --tertiary:#A6D0B5; --tertiary-container:#274E3A; --on-tertiary-container:#C2ECCD;
+  --surface:#1A1A2E; --on-surface:#E6E1E5; --on-surface-variant:#CAC4D0; --surface-variant:#49454F;
+  --outline:#948F8A; --outline-variant:#49454F;
+  --sc-low:#1E1E32; --sc:#232338; --sc-high:#2A2A3E;
+  --bezel:#3a3d44; --shadow:0 18px 36px -16px rgba(0,0,0,.7);
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--surface);color:var(--on-surface);scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--surface)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--primary)}
+::selection{background:var(--primary-container);color:var(--on-primary-container)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:var(--r-s)}
+.skip{position:absolute;left:-999px;top:10px;background:var(--primary);color:var(--on-primary);padding:10px 18px;border-radius:999px;z-index:100;text-decoration:none}
+.skip:focus{left:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+.ms{font-family:"Material Symbols Outlined";font-weight:400;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;width:1em;overflow:hidden;white-space:nowrap;direction:ltr;font-feature-settings:"liga";-webkit-font-feature-settings:"liga";user-select:none;flex:none}
+h1,h2,h3{letter-spacing:-.02em;font-weight:600}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.04;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4.2vw,48px);line-height:1.1;letter-spacing:-.025em}
+h3{font-size:20px;line-height:1.3}
+.lead{font-size:clamp(18px,1.9vw,21px);line-height:1.55;color:var(--on-surface-variant);max-width:34em}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--primary);margin-bottom:14px}
+.muted{color:var(--on-surface-variant)}
+
+/* nav */
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 1px 0 var(--outline-variant)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--on-surface);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.brand img{width:36px;height:36px;border-radius:10px}
+nav ul{display:flex;gap:2px;list-style:none;align-items:center}
+nav a.l{display:block;text-decoration:none;color:var(--on-surface-variant);font-size:15px;font-weight:500;padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a.l:hover{background:var(--sc-high);color:var(--on-surface)}
+.pill-soon{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;padding:9px 16px 9px 12px;border-radius:999px;background:var(--sc-high);color:var(--on-surface-variant);border:1px solid var(--outline-variant);cursor:pointer;white-space:nowrap;text-decoration:none;transition:background .2s,border-color .2s,box-shadow .2s,border-radius .3s var(--emph)}
+.pill-soon .ms{font-size:20px;color:var(--primary)}
+.pill-soon b{font-weight:600;color:var(--primary)}
+.pill-soon:hover{background:var(--primary-container);border-color:var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.pill-soon:active{border-radius:12px}
+@media(max-width:860px){nav li.opt{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:999px;border:1px solid transparent;transition:background .2s,box-shadow .2s,transform .3s var(--emph)}
+.btn.fill{background:var(--primary);color:var(--on-primary)}
+.btn.fill:hover{box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.btn.tonal{background:var(--secondary-container);color:var(--on-secondary-container)}
+.btn.tonal:hover{box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.btn:active{transform:scale(.97)}
+.btn .ms{font-size:20px}
+
+/* hero */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,96px);background:radial-gradient(900px 480px at 85% 20%,color-mix(in srgb,var(--primary-container) 70%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1 span{color:var(--primary)}
+.hero .lead{margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:28px}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;padding:7px 14px 7px 10px;border-radius:var(--r-s);border:1px solid var(--outline-variant);color:var(--on-surface-variant)}
+.chips .ms{font-size:18px;color:var(--primary)}
+.duo{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:1/1.5}
+.duo .phone{position:absolute}
+.duo .phone.a{width:57%;right:0;top:0;z-index:1}
+.duo .phone.b{width:50%;left:0;bottom:0;z-index:2}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.duo{width:min(100%,360px)}}
+
+/* device frame */
+.phone{border:6px solid var(--bezel);border-radius:30px;overflow:hidden;background:var(--bezel);box-shadow:var(--shadow);aspect-ratio:9/19.5}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:center top}
+
+/* sections */
+section.s{padding:clamp(56px,8vw,112px) 0}
+.s.alt{background:var(--sc-low)}
+.head{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
+.head h2{margin-bottom:16px}
+
+/* feature blocks */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center;padding:clamp(28px,4vw,56px) 0}
+.feat+.feat{border-top:1px solid var(--outline-variant)}
+.feat.flip .shot{order:-1}
+.feat h3{font-size:clamp(26px,3vw,34px);letter-spacing:-.02em;margin:0 0 14px}
+.feat p{color:var(--on-surface-variant);max-width:32em}
+.feat ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.feat li{display:flex;gap:12px;align-items:flex-start;color:var(--on-surface-variant)}
+.feat li .ms{font-size:20px;color:var(--primary);margin-top:3px}
+.ico{width:48px;height:48px;border-radius:50%;background:var(--primary-container);color:var(--on-primary-container);display:grid;place-items:center;flex:none}
+.shot{display:flex;justify-content:center;align-items:flex-start;gap:18px}
+.shot .phone{width:min(100%,280px)}
+.shot.two .phone{width:min(46%,250px)}
+.shot.two .phone:last-child{margin-top:48px}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat.flip .shot{order:0}}
+
+/* cards */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--sc-low);border-radius:var(--r-xxl);padding:24px;display:flex;flex-direction:column;gap:14px}
+.s.alt .card{background:var(--sc)}
+.card p{color:var(--on-surface-variant);font-size:16px;line-height:1.5}
+.card h3{font-size:19px}
+.card .row{display:flex;align-items:center;gap:12px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* donate */
+.donate{background:var(--primary-container);color:var(--on-primary-container);border-radius:var(--r-xxl);padding:clamp(22px,3vw,36px);margin-top:clamp(28px,4vw,48px)}
+.donate h3{font-size:22px;margin-bottom:8px}
+.donate p{max-width:42em;opacity:.92}
+
+/* faq */
+.faq{max-width:820px;display:grid;gap:10px}
+details{background:var(--sc-low);border-radius:var(--r-xl);transition:background .25s}
+details[open]{background:var(--sc-high)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:600;font-size:18px;border-radius:var(--r-xl)}
+summary::-webkit-details-marker{display:none}
+summary .ms{transition:transform .35s var(--emph);color:var(--on-surface-variant)}
+details[open] summary .ms{transform:rotate(180deg)}
+details .a{padding:0 24px 22px;color:var(--on-surface-variant);max-width:44em}
+details .a p+p{margin-top:10px}
+
+/* footer */
+footer{background:var(--sc);padding:40px 0 48px;margin-top:0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer p{font-size:15px;color:var(--on-surface-variant)}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px}
+footer a{color:var(--on-surface);font-weight:500;font-size:15px}
+footer .brand img{width:30px;height:30px;border-radius:8px}
+footer .brand{font-size:18px}
+.legal{width:100%;font-size:13.5px;color:var(--on-surface-variant);max-width:60em}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .45s var(--emph),transform .5s var(--emph);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Quitit, back to top"><img src="assets/icon-192.webp" width="36" height="36" alt="">Quitit</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li class="opt"><a class="l" href="#features">Features</a></li>
+        <li class="opt"><a class="l" href="#privacy">Privacy</a></li>
+        <li class="opt"><a class="l" href="#faq">FAQ</a></li>
+        <li><span class="pill-soon"><span class="ms" aria-hidden="true">play_arrow</span><span class="full">Coming to </span><b>Google Play</b></span></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">Habit tracker for Android</p>
+      <h1 id="h-hero" class="rv" style="--d:.05s">Break free. <span>Track your journey.</span></h1>
+      <p class="lead rv" style="--d:.1s">Count your free days, ride out cravings, keep a private journal and see what sets you off. Free, no ads, no account.</p>
+      <div class="cta rv" style="--d:.15s">
+        <a class="btn fill" href="#features">See how it works</a>
+      </div>
+      <ul class="chips rv" style="--d:.2s" aria-label="Highlights">
+        <li><span class="ms" aria-hidden="true">local_fire_department</span>Streak tracking</li>
+        <li><span class="ms" aria-hidden="true">spa</span>Breathing exercises</li>
+        <li><span class="ms" aria-hidden="true">emoji_events</span>Badges &amp; XP</li>
+        <li><span class="ms" aria-hidden="true">cloud_off</span>Works offline</li>
+      </ul>
+    </div>
+    <div class="duo rv" style="--d:.12s">
+      <div class="phone a"><img src="assets/home-540.jpg" width="540" height="1200" alt="Quitit home screen showing streak timer, money saved and level progress" fetchpriority="high"></div>
+      <div class="phone b"><img src="assets/craving-540.jpg" width="540" height="1200" alt="Quitit craving screen with breathing animation and resist button" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="features" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Features</p>
+      <h2 id="h-feat" class="rv">Simple tools for hard moments.</h2>
+      <p class="lead rv">Real screens, with sample data.</p>
+    </div>
+
+    <article class="feat">
+      <div class="rv">
+        <h3>Your progress at a glance</h3>
+        <p>See how long you have been free, how much money you have saved, and your current level. </p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">timer</span>Live timer counting days, hours and minutes since you quit</li>
+          <li><span class="ms" aria-hidden="true">trending_up</span>Money saved based on your daily cost</li>
+          <li><span class="ms" aria-hidden="true">star</span>XP and level system that rewards every positive action</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/home-540.jpg" width="540" height="1200" alt="Home screen with streak timer, money saved and level progress bar" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div class="rv">
+        <h3>Breathe through cravings</h3>
+        <p>When a craving hits, breathe along with a three-minute timer and note what set it off. Slipped? Start again. Your past days still count.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">self_improvement</span>Your own reason on screen when you need it</li>
+          <li><span class="ms" aria-hidden="true">psychology</span>Identify what triggered the craving</li>
+          <li><span class="ms" aria-hidden="true">emoji_events</span>XP for every craving you get through</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/craving-540.jpg" width="540" height="1200" alt="Craving screen with breathing animation circle and resist and slip buttons" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div class="rv">
+        <h3>Your journey on a calendar</h3>
+        <p>Every day is tracked. See your craving-free days, days you resisted, and days you slipped. The calendar gives you a clear picture of your progress over time.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">calendar_month</span>Month view of free days, cravings and slips</li>
+          <li><span class="ms" aria-hidden="true">local_fire_department</span>Tap a day to see what happened</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/calendar-540.jpg" width="540" height="1200" alt="Calendar view showing colour-coded days with streak counters" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div class="rv">
+        <h3>Badges, milestones and rewards</h3>
+        <p>Earn badges for streaks, resisting cravings, journalling and more. Hit milestones at key days and unlock achievements that celebrate how far you have come.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">workspace_premium</span>24 badges to earn</li>
+          <li><span class="ms" aria-hidden="true">verified</span>Milestones from one day to one year</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/journey-540.jpg" width="540" height="1200" alt="Journey screen showing earned badges and milestone timeline" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div class="rv">
+        <h3>Know your triggers</h3>
+        <p>See when cravings come, what sets them off and how your mood moves. Keep a journal with photos too: they stay inside the app, not in your gallery.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">psychology</span>Top triggers and times of day</li>
+          <li><span class="ms" aria-hidden="true">mood</span>Quick mood check-ins</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/insights-540.jpg" width="540" height="1200" alt="Insights with cravings by week, time of day and top triggers" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div class="rv">
+        <h3>Short, useful guides</h3>
+        <p>Plain reads on cravings, sleep and habits, plus things to do instead. Quitit is not medical advice.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">favorite</span>Things to do when a craving hits</li>
+          <li><span class="ms" aria-hidden="true">psychology</span>How cravings and habits work</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s">
+        <div class="phone"><img src="assets/resources-540.jpg" width="540" height="1200" alt="Resources screen with tips and coping strategies" loading="lazy"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="s alt" id="privacy" aria-labelledby="h-priv">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Private by design</p>
+      <h2 id="h-priv" class="rv">Your data stays on your phone. We never see it.</h2>
+      <p class="lead rv">No account, no server, no analytics.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv"><span class="ico"><span class="ms" aria-hidden="true">shield</span></span><h3>Stays on your phone</h3><p>Your streak, notes and photos are stored inside the app. Lock it with a PIN or fingerprint if you like.</p></div>
+      <div class="card rv" style="--d:.04s"><span class="ico"><span class="ms" aria-hidden="true">cloud_off</span></span><h3>Works offline</h3><p>Only tips, the privacy page and the helpline link need the internet.</p></div>
+      <div class="card rv" style="--d:.08s"><span class="ico"><span class="ms" aria-hidden="true">no_accounts</span></span><h3>No account needed</h3><p>No sign-up, no email. Install and start your quit journey immediately.</p></div>
+    </div>
+    <div class="donate rv">
+      <h3>Free with optional support</h3>
+      <p>Every feature is free, with no ads and no subscriptions. A tip unlocks nothing extra. If the app helps you, you can leave a tip through Google Play to support development.</p>
+      <p style="margin-top:16px"><a class="btn tonal" href="privacy.html">Read the full privacy policy<span class="ms" aria-hidden="true">arrow_outward</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">FAQ</p>
+      <h2 id="h-faq" class="rv">Questions, answered plainly.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Does it need an account?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>No. There is no sign-up. Install and start immediately.</p></div></details>
+      <details><summary>What habit can I track?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Any habit you want to quit: smoking, sugar, scrolling, nail biting, or anything else. You name it yourself.</p></div></details>
+      <details><summary>Where is my data?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Only on your phone. We run no servers and hold no copy. If you uninstall the app, your data is gone.</p></div></details>
+      <details><summary>How does the XP system work?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>You earn XP when you get through a craving, note a trigger or check in. XP fills a level bar. It is only for fun: nothing is locked behind it.</p></div></details>
+      <details><summary>Is it really free?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes. Every feature is free with no ads. You can leave a one-time tip through Google Play. The app shows the price in your currency first.</p></div></details>
+      <details><summary>Does it work offline?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes. Only tips, the privacy page and the helpline link need a connection.</p></div></details>
+      <details><summary>Can I reset and start over?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes. If you slip, start again and your history stays. To clear everything, use Settings, then Erase everything.</p></div></details>
+      <details><summary>Is it medical advice?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>No. Quitit is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Stopping alcohol, opioids or some medicines suddenly can be dangerous, so talk to a doctor first.</p></div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/icon-192.webp" width="30" height="30" alt="">Quitit</a>
+    <ul aria-label="Footer">
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="mailto:prathieshnav@gmail.com">Contact</a></li>
+      <li><a href="/">Back to portfolio</a></li>
+    </ul>
+    <p class="legal">&copy; 2026 Prathieshna Vekneswaran. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('top');
+  function sc(){h.classList.toggle('scrolled',scrollY>6)}sc();addEventListener('scroll',sc,{passive:true});
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},60);
+    setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},4500);
+  }else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
+</body>
+</html>
