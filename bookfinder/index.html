@@ -1,45 +1,398 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book Finder: search books, read free classics, listen</title>
-<meta name="description" content="Book Finder for Android: search by title, author or ISBN barcode, read legally free classics in the app and listen to free audiobooks. Free, with light ads.">
+<title>Book Finder: free books, audiobooks and ISBN scanner</title>
+<meta name="description" content="Search millions of books, read free classics, listen to free audiobooks and scan a barcode to look up any book. Android app, no account needed.">
 <link rel="canonical" href="https://prathieshna.github.io/bookfinder/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14100D" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Book Finder">
 <meta property="og:url" content="https://prathieshna.github.io/bookfinder/">
-<meta property="og:title" content="Book Finder">
-<meta property="og:description" content="Book Finder for Android: search by title, author or ISBN barcode, read legally free classics in the app and listen to free audiobooks. Free, with light ads.">
+<meta property="og:title" content="Book Finder: free books, audiobooks and ISBN scanner">
+<meta property="og:description" content="Search millions of books, read free classics, listen to free audiobooks and scan a barcode to look up any book. Android app, no account needed.">
 <meta property="og:image" content="https://prathieshna.github.io/bookfinder/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Book Finder: search any book, read and listen to free classics">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/icon-192.webp">
+<link rel="icon" href="assets/icon-192.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/home-540.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/guide.css?v=4">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Book Finder: Search & Read","operatingSystem":"Android","applicationCategory":"BooksApplication","description":"Book Finder for Android: search by title, author or ISBN barcode, read legally free classics in the app and listen to free audiobooks. Free, with light ads.","url":"https://prathieshna.github.io/bookfinder/","installUrl":"https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"https://prathieshna.github.io/#me","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward,auto_stories,barcode_scanner,bedtime,block,bookmark,download,expand_more,favorite,headphones,history,library_books,manage_search,menu_book,no_accounts,phone_android,play_arrow,record_voice_over,reviews,search,share,shield,speed,translate,verified&display=block" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://prathieshna.github.io/bookfinder/#app","name":"Book Finder: Search & Read","alternateName":"Book Finder","operatingSystem":"Android 7.0 or later","applicationCategory":"ReferenceApplication","description":"Search millions of books, read free classics, listen to free audiobooks and scan a barcode to look up any book. Android app, no account needed.","url":"https://prathieshna.github.io/bookfinder/","installUrl":"https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder","image":"https://prathieshna.github.io/bookfinder/assets/og.jpg","screenshot":["https://prathieshna.github.io/bookfinder/assets/home-540.webp","https://prathieshna.github.io/bookfinder/assets/free-books-540.webp","https://prathieshna.github.io/bookfinder/assets/details-540.webp","https://prathieshna.github.io/bookfinder/assets/reader-540.webp","https://prathieshna.github.io/bookfinder/assets/player-540.webp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"https://prathieshna.github.io/#me","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Prathieshna Vekneswaran","item":"https://prathieshna.github.io/"},{"@type":"ListItem","position":2,"name":"Book Finder","item":"https://prathieshna.github.io/bookfinder/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are the books really free and legal?","acceptedAnswer":{"@type":"Answer","text":"Yes. The books you can read in full are in the public domain or openly licensed. They come from the Internet Archive and Project Gutenberg. For newer books you see the details, and a Google Books preview when there is one."}},{"@type":"Question","name":"How do I look up a book by its barcode?","acceptedAnswer":{"@type":"Answer","text":"Tap the barcode icon in the search bar and point your camera at the code on the back cover. Book Finder reads the ISBN and opens the book."}},{"@type":"Question","name":"Can I read without internet?","acceptedAnswer":{"@type":"Answer","text":"You need a connection to search, stream and read in the app. You can download free books as PDF or EPUB and open them offline in any reading app."}},{"@type":"Question","name":"Where do the audiobooks come from?","acceptedAnswer":{"@type":"Answer","text":"From LibriVox, where volunteers read public-domain books aloud. If a free book has no recording, your phone can read it aloud instead."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. There is no sign-up. Your favourites and reading history stay on your phone."}},{"@type":"Question","name":"Is Book Finder free?","acceptedAnswer":{"@type":"Answer","text":"Yes, with light ads that never cover what you read. A one-time purchase removes them for good. Google Play shows the price in your currency first."}},{"@type":"Question","name":"Does it use AI?","acceptedAnswer":{"@type":"Answer","text":"Some phones can summarise a description or find a book from a plain sentence. This runs on the phone itself. If your phone does not support it, those buttons do not appear."}},{"@type":"Question","name":"Is there an iPhone version?","acceptedAnswer":{"@type":"Answer","text":"Not at the moment. Book Finder is for Android phones and tablets."}}]}]}</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --primary:#A34700; --on-primary:#FFFFFF; --primary-container:#FFE1CC; --on-primary-container:#3A1800;
+  --secondary:#6B5B50; --secondary-container:#F2DFD2; --on-secondary-container:#2A1A10;
+  --tertiary:#5C6135; --tertiary-container:#E1E6B0; --on-tertiary-container:#1A1D00;
+  --surface:#FFF8F4; --on-surface:#221A15; --on-surface-variant:#52443B; --surface-variant:#F4DED3;
+  --outline:#85746A; --outline-variant:#D7C2B7;
+  --sc-low:#FCF0E9; --sc:#F6EAE2; --sc-high:#F0E3DB;
+  --bezel:#17120F; --shadow:0 18px 36px -16px rgba(50,25,8,.4);
+  --font:"Google Sans Flex","Google Sans",Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(16px,4vw,48px);
+  --emph:cubic-bezier(.2,0,0,1);
+  --r-s:8px; --r-m:12px; --r-l:16px; --r-xl:24px; --r-xxl:28px;
+}
+@media(prefers-color-scheme:dark){:root{
+  --primary:#FFB786; --on-primary:#4F2000; --primary-container:#5C2A08; --on-primary-container:#FFE1CC;
+  --secondary:#D8C2B5; --secondary-container:#4C3A2E; --on-secondary-container:#F2DFD2;
+  --tertiary:#C5CA96; --tertiary-container:#434921; --on-tertiary-container:#E1E6B0;
+  --surface:#14100D; --on-surface:#F0E0D7; --on-surface-variant:#D5C3B8; --surface-variant:#52443B;
+  --outline:#9E8D82; --outline-variant:#4A3D35;
+  --sc-low:#1C1613; --sc:#231C18; --sc-high:#2C241F;
+  --bezel:#3d352f; --shadow:0 18px 36px -16px rgba(0,0,0,.75);
+}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--surface);color:var(--on-surface);scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--surface)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--primary)}
+::selection{background:var(--primary-container);color:var(--on-primary-container)}
+:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:var(--r-s)}
+.skip{position:absolute;left:-999px;top:10px;background:var(--primary);color:var(--on-primary);padding:10px 18px;border-radius:999px;z-index:100;text-decoration:none}
+.skip:focus{left:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+.ms{font-family:"Material Symbols Outlined";font-weight:400;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;width:1em;overflow:hidden;white-space:nowrap;direction:ltr;font-feature-settings:"liga";-webkit-font-feature-settings:"liga";user-select:none;flex:none}
+h1,h2,h3{letter-spacing:-.02em;font-weight:600}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.04;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4.2vw,48px);line-height:1.1;letter-spacing:-.025em}
+h3{font-size:20px;line-height:1.3}
+.lead{font-size:clamp(18px,1.9vw,21px);line-height:1.55;color:var(--on-surface-variant);max-width:34em}
+.eyebrow{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--primary);margin-bottom:14px}
+.muted{color:var(--on-surface-variant)}
+
+/* nav */
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 1px 0 var(--outline-variant)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--on-surface);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.brand img{width:36px;height:36px;border-radius:10px}
+nav ul{display:flex;gap:2px;list-style:none;align-items:center}
+nav a.l{display:block;text-decoration:none;color:var(--on-surface-variant);font-size:15px;font-weight:500;padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+nav a.l:hover{background:var(--sc-high);color:var(--on-surface)}
+.pill-play{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;padding:9px 16px 9px 12px;border-radius:999px;background:var(--sc-high);color:var(--on-surface-variant);border:1px solid var(--outline-variant);cursor:pointer;white-space:nowrap;text-decoration:none;transition:background .2s,border-color .2s,box-shadow .2s,border-radius .3s var(--emph)}
+.pill-play .ms{font-size:20px;color:var(--primary)}
+.pill-play b{font-weight:600;color:var(--primary)}
+.pill-play:hover{background:var(--primary-container);border-color:var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.pill-play:active{border-radius:12px}
+@media(max-width:860px){nav li.opt{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:999px;border:1px solid transparent;transition:background .2s,box-shadow .2s,transform .3s var(--emph)}
+.btn.fill{background:var(--primary);color:var(--on-primary)}
+.btn.fill:hover{box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.btn.tonal{background:var(--secondary-container);color:var(--on-secondary-container)}
+.btn.tonal:hover{box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.btn:active{transform:scale(.97)}
+.btn .ms{font-size:20px}
+
+/* hero */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,96px);background:radial-gradient(900px 480px at 85% 20%,color-mix(in srgb,var(--primary-container) 70%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1 span{color:var(--primary)}
+.hero .lead{margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:28px}
+.chips li{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500;padding:7px 14px 7px 10px;border-radius:var(--r-s);border:1px solid var(--outline-variant);color:var(--on-surface-variant)}
+.chips .ms{font-size:18px;color:var(--primary)}
+.duo{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:1/1.5}
+.duo .phone{position:absolute}
+.duo .phone.a{width:57%;right:0;top:0;z-index:1}
+.duo .phone.b{width:50%;left:0;bottom:0;z-index:2}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.duo{width:min(100%,360px)}}
+
+/* device frame */
+.phone{border:6px solid var(--bezel);border-radius:30px;overflow:hidden;background:var(--bezel);box-shadow:var(--shadow);aspect-ratio:9/19.5}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:center top}
+
+/* sections */
+section.s{padding:clamp(56px,8vw,112px) 0}
+.s.alt{background:var(--sc-low)}
+.head{max-width:760px;margin-bottom:clamp(28px,4vw,52px)}
+.head h2{margin-bottom:16px}
+
+/* feature blocks */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center;padding:clamp(28px,4vw,56px) 0}
+.feat+.feat{border-top:1px solid var(--outline-variant)}
+.feat.flip .shot{order:-1}
+.feat h3{font-size:clamp(26px,3vw,34px);letter-spacing:-.02em;margin:0 0 14px}
+.feat p{color:var(--on-surface-variant);max-width:32em}
+.feat ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.feat li{display:flex;gap:12px;align-items:flex-start;color:var(--on-surface-variant)}
+.feat li .ms{font-size:20px;color:var(--primary);margin-top:3px}
+.ico{width:48px;height:48px;border-radius:50%;background:var(--primary-container);color:var(--on-primary-container);display:grid;place-items:center;flex:none}
+.shot{display:flex;justify-content:center;align-items:flex-start;gap:18px}
+.shot .phone{width:min(100%,280px)}
+.shot.two .phone{width:min(46%,250px)}
+.shot.two .phone:last-child{margin-top:48px}
+@media(max-width:860px){.feat{grid-template-columns:1fr}.feat.flip .shot{order:0}}
+
+/* cards */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--sc-low);border-radius:var(--r-xxl);padding:24px;display:flex;flex-direction:column;gap:14px}
+.s.alt .card{background:var(--sc)}
+.card p{color:var(--on-surface-variant);font-size:16px;line-height:1.5}
+.card h3{font-size:19px}
+.card .row{display:flex;align-items:center;gap:12px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+
+/* donate */
+.donate{background:var(--primary-container);color:var(--on-primary-container);border-radius:var(--r-xxl);padding:clamp(22px,3vw,36px);margin-top:clamp(28px,4vw,48px)}
+.donate h3{font-size:22px;margin-bottom:8px}
+.donate p{max-width:42em;opacity:.92}
+
+/* faq */
+.faq{max-width:820px;display:grid;gap:10px}
+details{background:var(--sc-low);border-radius:var(--r-xl);transition:background .25s}
+details[open]{background:var(--sc-high)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:600;font-size:18px;border-radius:var(--r-xl)}
+summary::-webkit-details-marker{display:none}
+summary .ms{transition:transform .35s var(--emph);color:var(--on-surface-variant)}
+details[open] summary .ms{transform:rotate(180deg)}
+details .a{padding:0 24px 22px;color:var(--on-surface-variant);max-width:44em}
+details .a p+p{margin-top:10px}
+
+/* footer */
+footer{background:var(--sc);padding:40px 0 48px;margin-top:0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer p{font-size:15px;color:var(--on-surface-variant)}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px}
+footer a{color:var(--on-surface);font-weight:500;font-size:15px}
+footer .brand img{width:30px;height:30px;border-radius:8px}
+footer .brand{font-size:18px}
+.legal{width:100%;font-size:13.5px;color:var(--on-surface-variant);max-width:60em}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .45s var(--emph),transform .5s var(--emph);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01ms!important}
+}
+.shot.wide3{gap:14px}
+.steps{counter-reset:s;list-style:none;display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}.brand{white-space:nowrap}@media(max-width:440px){.pill-play .full{display:none}}.steps li{background:var(--sc);border-radius:var(--r-xxl);padding:24px}.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--primary-container);color:var(--on-primary-container);font-weight:600;margin-bottom:12px}.steps p{color:var(--on-surface-variant);font-size:16px;line-height:1.5}@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
 </head>
-<body class="bookfinder">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="w"><a class="brand" href="/bookfinder/"><img src="assets/icon-192.webp" width="36" height="36" alt="">Book Finder</a></div></header>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Book Finder, back to top"><img src="assets/icon-192.webp" width="36" height="36" alt="">Book Finder</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li class="opt"><a class="l" href="#features">Features</a></li>
+        <li class="opt"><a class="l" href="#guides">Guides</a></li>
+        <li class="opt"><a class="l" href="#privacy">Privacy</a></li>
+        <li class="opt"><a class="l" href="#faq">FAQ</a></li>
+        <li><a class="pill-play" href="https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder&amp;referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite" target="_blank" rel="noopener"><span class="ms" aria-hidden="true">play_arrow</span><span class="full">Get it on </span><b>Google Play</b></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main id="main">
-<div class="w">
-<h1>Find your next book. Read or listen.</h1>
-<p class="lead">Search by title, author, subject or barcode. Open legally free classics right away.</p>
-<div class="go" style="margin-top:22px"><a class="b p" href="https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder&amp;referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite">Google Play</a><a class="b" href="#guides">Guides</a></div>
-</div>
-<div class="gwrap" style="padding-bottom:0"><div class="gal"><img src="assets/shot-1.webp" width="540" height="960" alt="Search results with free classic books"><img src="assets/shot-2.webp" width="540" height="960" alt="A book page with description, read and listen buttons"><img src="assets/shot-3.webp" width="540" height="960" alt="Audiobook player with speed, sleep timer and chapters"><img src="assets/shot-4.webp" width="540" height="960" alt="Reading a scanned classic inside the app"></div></div>
-<div class="w">
-<h2>What it does</h2>
-<ul><li><strong>Search millions of books</strong> by title, author, subject or ISBN, or scan the barcode with your camera.</li><li><strong>Read free books in the app,</strong> or download them as PDF or EPUB.</li><li><strong>Listen to free audiobooks</strong> read by volunteers, with speed control and a sleep timer.</li><li><strong>Pick up where you stopped.</strong> It remembers your place in each book and audiobook.</li><li><strong>See ratings and reviews</strong> from other readers before you choose.</li></ul>
-<h2>Why it exists</h2>
-<p>Thousands of classics are free and legal to read, but they are spread over several libraries and easy to miss. Book Finder searches them together with information about newer books, so the next book is as close as the next video.</p>
-<h2>Good to know</h2>
-<ul><li>Only books that are in the public domain or openly licensed can be read in full. For newer books you see details, and a preview when one exists.</li><li>It is free with light ads. A one-time purchase removes them.</li><li>Book information comes from Google Books, Open Library, the Internet Archive, Project Gutenberg, LibriVox and Wikipedia. Book Finder is independent of them.</li><li>Android only.</li></ul>
-</div>
-<section class="gwrap bookfinder" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Why reading is worth the time, and where to find books for free.</p><ul class="gg"><li><a class="gc" href="/bookfinder/books-vs-short-videos.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M70 50q40 -16 64 8 24 -24 64 -8v80q-40 -14 -64 8 -24 -22 -64 -8zM134 58v80" /><rect x="262" y="34" width="62" height="106" rx="12" opacity=".4"/><path d="M284 74v26l22 -13z" fill="currentColor" opacity=".4"/></g></svg><span><em>The science</em><b>Swapping short videos for books: what the evidence says</b></span></a></li><li><a class="gc" href="/bookfinder/free-books-legally.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M130 140V46h26v94zM168 140V34h30v106zM210 140V54h24v86zM250 138l-14 -84 24 -4 14 84z" /><path d="M100 144h200" opacity=".35"/></g></svg><span><em>How to</em><b>How to find free books legally</b></span></a></li></ul></section>
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">Free book app for Android</p>
+      <h1 id="h-hero" class="rv" style="--d:.05s">Find your next book. <span>Read or listen.</span></h1>
+      <p class="lead rv" style="--d:.1s">Search millions of books by title, author or barcode. Open free classics right away, or play the audiobook. No account.</p>
+      <div class="cta rv" style="--d:.15s">
+        <a class="btn fill" href="https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder&amp;referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite" target="_blank" rel="noopener">Google Play</a>
+        <a class="btn tonal" href="#features">Features</a>
+      </div>
+      <ul class="chips rv" style="--d:.2s" aria-label="Highlights">
+        <li><span class="ms" aria-hidden="true">menu_book</span>Free classics</li>
+        <li><span class="ms" aria-hidden="true">headphones</span>Audiobooks</li>
+        <li><span class="ms" aria-hidden="true">barcode_scanner</span>ISBN scanner</li>
+        <li><span class="ms" aria-hidden="true">no_accounts</span>No account</li>
+      </ul>
+    </div>
+    <div class="duo rv" style="--d:.12s">
+      <div class="phone a"><img src="assets/home-540.webp" width="540" height="1200" alt="Book Finder home with a book to continue, favourites and picks for today" fetchpriority="high"></div>
+      <div class="phone b"><img src="assets/player-540.webp" width="540" height="1200" alt="Audiobook player with chapters, speed and sleep timer" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="features" aria-labelledby="h-feat">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Features</p>
+      <h2 id="h-feat" class="rv">From curious to reading in a minute.</h2>
+      <p class="lead rv">Every screen below is from the real app.</p>
+    </div>
+
+    <article class="feat">
+      <div class="rv">
+        <h3>Free books, ready to open</h3>
+        <p>Tap Free books and search. You only see titles you can read in full, so there are no dead ends.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">library_books</span>Public-domain books from the Internet Archive and Project Gutenberg</li>
+          <li><span class="ms" aria-hidden="true">download</span>Keep a copy as PDF or EPUB</li>
+          <li><span class="ms" aria-hidden="true">verified</span>Legal to read and download</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s"><div class="phone"><img src="assets/free-books-540.webp" width="540" height="1200" alt="Search results for Sherlock Holmes showing free books to read and download" loading="lazy"></div></div>
+    </article>
+
+
+    <article class="feat flip">
+      <div class="rv">
+        <h3>A clean page to read on</h3>
+        <p>Books open inside the app, in their original scanned pages. Close it, and your place is remembered.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">auto_stories</span>Read in the app, with nothing on top of the page</li>
+          <li><span class="ms" aria-hidden="true">history</span>Continue from the home screen</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s"><div class="phone"><img src="assets/reader-540.webp" width="540" height="1200" alt="Reading a scanned edition of Pride and Prejudice inside the app" loading="lazy"></div></div>
+    </article>
+
+
+    <article class="feat">
+      <div class="rv">
+        <h3>Listen while you walk, cook or rest</h3>
+        <p>Play free audiobooks read by people, or let your phone read a free book aloud.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">headphones</span>LibriVox audiobooks, chapter by chapter</li>
+          <li><span class="ms" aria-hidden="true">bedtime</span>Sleep timer, speed control and lock-screen buttons</li>
+          <li><span class="ms" aria-hidden="true">record_voice_over</span>Optional natural voice that runs on your phone</li>
+        </ul>
+      </div>
+      <div class="shot two rv" style="--d:.08s"><div class="phone"><img src="assets/listen-540.webp" width="540" height="1200" alt="Options to listen: audiobook, read the whole book aloud, or the description" loading="lazy"></div><div class="phone"><img src="assets/player-540.webp" width="540" height="1200" alt="Audiobook player for Pride and Prejudice" loading="lazy"></div></div>
+    </article>
+
+
+    <article class="feat flip">
+      <div class="rv">
+        <h3>Know a book before you start it</h3>
+        <p>See what it is about and what other readers think, then decide.</p>
+        <ul>
+          <li><span class="ms" aria-hidden="true">reviews</span>Ratings and reader numbers from Open Library</li>
+          <li><span class="ms" aria-hidden="true">manage_search</span>About the author, and more books like it</li>
+          <li><span class="ms" aria-hidden="true">translate</span>Translate a description on your phone</li>
+        </ul>
+      </div>
+      <div class="shot rv" style="--d:.08s"><div class="phone"><img src="assets/details-540.webp" width="540" height="1200" alt="Book page with description, rating, and Read and Listen buttons" loading="lazy"></div></div>
+    </article>
+
+  </div>
+</section>
+
+<section class="s alt" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">ISBN lookup</p>
+      <h2 id="h-how" class="rv">Holding a book? Scan it.</h2>
+      <p class="lead rv">Handy in a bookshop, a library or a friend's living room.</p>
+    </div>
+    <ol class="steps rv">
+      <li><h3>Tap the barcode icon</h3><p>It is in the search bar on the first screen.</p></li>
+      <li><h3>Point at the back cover</h3><p>The scanner reads the ISBN, the 13-digit number under the bars.</p></li>
+      <li><h3>See the book</h3><p>Rating, reviews and description. If it is free, start reading.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="s" id="why" aria-labelledby="h-why">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Why it exists</p>
+      <h2 id="h-why" class="rv">A good book should be as easy to open as a video.</h2>
+      <p class="lead rv">Thousands of great books are free and legal, but they are spread over several libraries and easy to miss. Book Finder searches them together, next to information about newer books. So when you have ten minutes, a book is one tap away.</p>
+      <p style="margin-top:20px" class="rv"><a href="/bookfinder/books-vs-short-videos.html">Read what research says about books and short videos</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="privacy" aria-labelledby="h-priv">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Privacy</p>
+      <h2 id="h-priv" class="rv">Your shelf stays on your phone.</h2>
+      <p class="lead rv">We run no servers and have no accounts. The app has ads, so here is the plain version.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv"><span class="ico"><span class="ms" aria-hidden="true">phone_android</span></span><h3>Kept on your phone</h3><p>Favourites, recent searches, history and your place in each book. We never receive them.</p></div>
+      <div class="card rv" style="--d:.04s"><span class="ico"><span class="ms" aria-hidden="true">search</span></span><h3>Sent to find books</h3><p>Your search words go to the book libraries, such as Google Books and Open Library. Without them there are no results.</p></div>
+      <div class="card rv" style="--d:.08s"><span class="ico"><span class="ms" aria-hidden="true">block</span></span><h3>Ads</h3><p>Google AdMob shows the ads and may use your advertising ID. Remove ads once, and the app stops asking for them.</p></div>
+    </div>
+    <div class="donate rv">
+      <h3>The full details</h3>
+      <p>Which services the app talks to, what they receive and how to delete everything.</p>
+      <p style="margin-top:16px"><a class="btn tonal" href="privacy.html">Privacy policy<span class="ms" aria-hidden="true">arrow_outward</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">FAQ</p>
+      <h2 id="h-faq" class="rv">Questions, answered plainly.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Are the books really free and legal?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes. The books you can read in full are in the public domain or openly licensed. They come from the Internet Archive and Project Gutenberg. For newer books you see the details, and a Google Books preview when there is one.</p></div></details>
+      <details><summary>How do I look up a book by its barcode?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Tap the barcode icon in the search bar and point your camera at the code on the back cover. Book Finder reads the ISBN and opens the book.</p></div></details>
+      <details><summary>Can I read without internet?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>You need a connection to search, stream and read in the app. You can download free books as PDF or EPUB and open them offline in any reading app.</p></div></details>
+      <details><summary>Where do the audiobooks come from?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>From LibriVox, where volunteers read public-domain books aloud. If a free book has no recording, your phone can read it aloud instead.</p></div></details>
+      <details><summary>Do I need an account?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>No. There is no sign-up. Your favourites and reading history stay on your phone.</p></div></details>
+      <details><summary>Is Book Finder free?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Yes, with light ads that never cover what you read. A one-time purchase removes them for good. Google Play shows the price in your currency first.</p></div></details>
+      <details><summary>Does it use AI?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Some phones can summarise a description or find a book from a plain sentence. This runs on the phone itself. If your phone does not support it, those buttons do not appear.</p></div></details>
+      <details><summary>Is there an iPhone version?<span class="ms" aria-hidden="true">expand_more</span></summary><div class="a"><p>Not at the moment. Book Finder is for Android phones and tablets.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- guides --><style>/* guide cards, also used on app pages */
+.gwrap{max-width:1180px;margin:0 auto;padding:56px clamp(20px,4vw,44px)}.gwrap h2{font-size:clamp(28px,4vw,40px);margin:0 0 6px}.gwrap>p{margin:0 0 22px;font-size:18px}
+.gg{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gg li{margin:0;display:flex}
+.gc{display:flex;flex-direction:column;width:100%;border-radius:26px;overflow:hidden;text-decoration:none!important;background:var(--gb,#eef1f7);color:var(--gf,#1f1f1f)!important;border:1px solid var(--gl,transparent)}
+.gc svg{display:block;width:100%;height:auto;background:var(--gt);color:var(--go)}.gc span{padding:16px 18px 20px}.gc em{font-style:normal;font-size:14px;font-weight:600;display:block;margin-bottom:4px}.gc b{font-size:19px;line-height:1.25;font-weight:600;display:block}.gc:hover b{text-decoration:underline;text-underline-offset:3px}.gc:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:900px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.gg{grid-template-columns:1fr}}
+.gwrap{--gt:#ffe1cc;--go:#3a1800;--gb:var(--card,#fff);--gf:var(--ink,#1f1f1f);--gl:var(--line,var(--outline-variant,#d9dce3))}@media(prefers-color-scheme:dark){.gwrap{--gb:var(--sc,#1d2026);--gf:var(--on-surface,#e6e8ee);--gl:var(--outline-variant,#3a3f49)}}</style>
+<section class="gwrap" id="guides" aria-labelledby="h-guides"><h2 id="h-guides">Guides</h2><p>Why reading is worth the time, and where to find books for free.</p><ul class="gg"><li><a class="gc" href="/bookfinder/books-vs-short-videos.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M70 50q40 -16 64 8 24 -24 64 -8v80q-40 -14 -64 8 -24 -22 -64 -8zM134 58v80" /><rect x="262" y="34" width="62" height="106" rx="12" opacity=".4"/><path d="M284 74v26l22 -13z" fill="currentColor" opacity=".4"/></g></svg><span><em>The science</em><b>Swapping short videos for books: what the evidence says</b></span></a></li><li><a class="gc" href="/bookfinder/free-books-legally.html"><svg viewBox="0 0 400 170" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M130 140V46h26v94zM168 140V34h30v106zM210 140V54h24v86zM250 138l-14 -84 24 -4 14 84z" /><path d="M100 144h200" opacity=".35"/></g></svg><span><em>How to</em><b>How to find free books legally</b></span></a></li></ul></section><!-- /guides -->
 </main>
-<footer><div class="w"><a href="/bookfinder/">Book Finder</a><a href="/">Portfolio</a><p>Google Play is a trademark of Google LLC. This website counts visits with Cloudflare, without cookies.</p></div></footer>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/icon-192.webp" width="30" height="30" alt="">Book Finder</a>
+    <ul aria-label="Footer">
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="mailto:prathieshnav@gmail.com">Contact</a></li>
+      <li><a href="/">Back to portfolio</a></li>
+    </ul>
+    <p class="legal">&copy; 2026 Prathieshna Vekneswaran. Google Play and Google Books are trademarks of Google LLC. Book Finder is independent of Google Books, Open Library, the Internet Archive, Project Gutenberg, LibriVox, Wikipedia and Goodreads. This website counts visits with Cloudflare, without cookies.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('top');
+  function sc(){h.classList.toggle('scrolled',scrollY>6)}sc();addEventListener('scroll',sc,{passive:true});
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},60);
+    setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},4500);
+  }else els.forEach(function(e){e.classList.add('in')});
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "343a9e34d2a446a4b8c80b96e85eb1b1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
