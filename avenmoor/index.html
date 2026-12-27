@@ -68,8 +68,8 @@ main section::before{content:'';position:absolute;left:0;right:0;top:-47px;heigh
 .back{position:absolute;z-index:2;left:max(16px,env(safe-area-inset-left));top:16px;color:var(--cream);text-decoration:none;background:rgba(27,36,64,.86);padding:9px 16px}
 .music{border:0;cursor:pointer;color:var(--cream);font:400 25px/1 Jersey,"Courier New",monospace;background:rgba(27,36,64,.86);padding:7px 14px}
 .music[aria-pressed=true]{background:var(--gold);color:var(--ink)}
-.music{display:grid;place-items:center;min-width:44px;padding:0 10px}.music svg{display:block}.music .on,.music[aria-pressed=true] .off{display:none}.music[aria-pressed=true] .on{display:inline}
-.back{display:grid;place-items:center;min-width:44px;min-height:40px;padding:0 10px}.back svg{display:block}
+.music{display:grid;place-items:center;width:48px;height:48px;padding:0}.music svg{display:block}.music .on,.music[aria-pressed=true] .off{display:none}.music[aria-pressed=true] .on{display:inline}
+.back{display:grid;place-items:center;width:48px;height:48px;padding:0}.back svg{display:block}
 .name{position:absolute;z-index:2;left:0;right:0;top:clamp(74px,12vh,130px);text-align:center;padding:0 12px}
 h1{font-size:clamp(84px,17.5vw,210px);color:var(--cream);text-shadow:var(--d) 0 0 var(--ink),calc(-1*var(--d)) 0 0 var(--ink),0 var(--d) 0 var(--ink),0 calc(-1*var(--d)) 0 var(--ink),0 calc(2*var(--d)) 0 var(--ink)}
 h1 span{display:inline-block;animation:wave 3.4s ease-in-out infinite;animation-delay:calc(var(--i)*.16s)}
@@ -135,8 +135,8 @@ footer a{display:inline-block;padding:6px 0}
 @media(max-width:480px){body{font-size:24px}.name p{font-size:23px;padding:7px 12px}.btn{font-size:31px;padding:18px 24px 20px}.road li{font-size:26px;gap:14px}.road small{font-size:21px}.facts li{padding:16px 14px}.facts b{font-size:31px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}h1 span{animation:none}.pads img{transition:none}}
 /* Three feathers to find, as in every chapter of the game. */
-.top{position:fixed;z-index:8;right:max(16px,env(safe-area-inset-right));top:16px;display:flex;gap:8px;align-items:stretch}
-#bag{display:flex;align-items:center;gap:8px;margin:0;background:rgba(27,36,64,.86);color:var(--cream);padding:7px 14px}
+.top{position:fixed;z-index:8;right:max(16px,env(safe-area-inset-right));top:16px;display:flex;gap:8px;align-items:center}
+#bag{display:flex;align-items:center;gap:8px;margin:0;box-sizing:border-box;height:48px;line-height:1;background:rgba(27,36,64,.86);color:var(--cream);padding:0 14px}
 #bag img{width:18px;height:auto}
 .feather{position:absolute;z-index:3;width:60px;height:60px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .feather img{width:27px;height:auto;animation:wave 2.4s ease-in-out infinite}
