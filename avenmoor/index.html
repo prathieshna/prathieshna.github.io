@@ -66,6 +66,10 @@ main section::before{content:'';position:absolute;left:0;right:0;top:-47px;heigh
 #scene canvas{position:absolute;inset:0;width:100%;height:100%}
 #scene .dots{position:absolute;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(#000 1px,transparent 1px),linear-gradient(90deg,#000 1px,transparent 1px);background-size:var(--dot,4px) var(--dot,4px)}
 .back{position:absolute;z-index:2;left:max(16px,env(safe-area-inset-left));top:16px;color:var(--cream);text-decoration:none;background:rgba(27,36,64,.86);padding:9px 16px}
+.music{border:0;cursor:pointer;color:var(--cream);font:400 25px/1 Jersey,"Courier New",monospace;background:rgba(27,36,64,.86);padding:7px 14px}
+.music[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.music{display:grid;place-items:center;min-width:44px;padding:0 10px}.music svg{display:block}.music .on,.music[aria-pressed=true] .off{display:none}.music[aria-pressed=true] .on{display:inline}
+.back{display:grid;place-items:center;min-width:44px;min-height:40px;padding:0 10px}.back svg{display:block}
 .name{position:absolute;z-index:2;left:0;right:0;top:clamp(74px,12vh,130px);text-align:center;padding:0 12px}
 h1{font-size:clamp(84px,17.5vw,210px);color:var(--cream);text-shadow:var(--d) 0 0 var(--ink),calc(-1*var(--d)) 0 0 var(--ink),0 var(--d) 0 var(--ink),0 calc(-1*var(--d)) 0 var(--ink),0 calc(2*var(--d)) 0 var(--ink)}
 h1 span{display:inline-block;animation:wave 3.4s ease-in-out infinite;animation-delay:calc(var(--i)*.16s)}
@@ -131,7 +135,8 @@ footer a{display:inline-block;padding:6px 0}
 @media(max-width:480px){body{font-size:24px}.name p{font-size:23px;padding:7px 12px}.btn{font-size:31px;padding:18px 24px 20px}.road li{font-size:26px;gap:14px}.road small{font-size:21px}.facts li{padding:16px 14px}.facts b{font-size:31px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}h1 span{animation:none}.pads img{transition:none}}
 /* Three feathers to find, as in every chapter of the game. */
-#bag{position:fixed;z-index:8;right:max(16px,env(safe-area-inset-right));top:16px;display:flex;align-items:center;gap:8px;margin:0;background:rgba(27,36,64,.86);color:var(--cream);padding:7px 14px}
+.top{position:fixed;z-index:8;right:max(16px,env(safe-area-inset-right));top:16px;display:flex;gap:8px;align-items:stretch}
+#bag{display:flex;align-items:center;gap:8px;margin:0;background:rgba(27,36,64,.86);color:var(--cream);padding:7px 14px}
 #bag img{width:18px;height:auto}
 .feather{position:absolute;z-index:3;width:60px;height:60px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .feather img{width:27px;height:auto;animation:wave 2.4s ease-in-out infinite}
@@ -144,7 +149,7 @@ footer a{display:inline-block;padding:6px 0}
 <header id="scene">
   <canvas id="sky" role="img" aria-label="Arin in a red hood and Neela in a yellow shawl sit side by side on a cliff and look out over the sea"></canvas>
   <div class="dots"></div>
-  <a class="back" href="/">Prathieshna's portfolio</a>
+  <a class="back" href="/" aria-label="Back to Prathieshna's portfolio" title="Back to the portfolio"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="1" y="5" width="1" height="2"/><rect x="2" y="4" width="1" height="4"/><rect x="3" y="3" width="1" height="6"/><rect x="4" y="2" width="1" height="8"/><rect x="5" y="5" width="6" height="2"/></svg></a>
   <div class="name">
     <h1 aria-label="Avenmoor"></h1>
     <p>Climb the rain. Walk the frost. Ride the wind.</p>
@@ -159,7 +164,7 @@ footer a{display:inline-block;padding:6px 0}
   </div>
 </header>
 
-<p id="bag" role="status"><img src="assets/feather.webp" alt=""><span>0 of 3</span></p>
+<div class="top"><button class="music" type="button" aria-pressed="false" aria-label="Music" title="Music"><svg viewBox="0 0 12 12" width="24" height="24" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><rect x="1" y="4" width="3" height="4"/><rect x="4" y="3" width="1" height="6"/><rect x="5" y="2" width="1" height="8"/><rect x="6" y="1" width="1" height="10"/><g class="on"><rect x="8" y="4" width="1" height="4"/><rect x="9" y="2" width="1" height="2"/><rect x="9" y="8" width="1" height="2"/><rect x="10" y="3" width="1" height="6"/></g><g class="off"><rect x="8" y="4" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/><rect x="11" y="7" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="8" y="7" width="1" height="1"/></g></svg></button><p id="bag" role="status"><img src="assets/feather.webp" alt=""><span>0 of 3</span></p></div>
 
 <main>
 <section id="story">
@@ -370,9 +375,39 @@ footer a{display:inline-block;padding:6px 0}
     var go=function(){if(still){now=w;bits=[];paint(0)}else{next=w;turn=0}};
     document.querySelectorAll('.pads button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.w===w)});
     document.getElementById('hint').textContent={clear:'Go on, change the weather',rain:'Rain makes the vines grow',frost:'Frost makes the water hard',wind:'The wind carries you far'}[w];
+    mixTo(w);
     if(sky[w])go();else load('sky-'+w,function(i){sky[w]=i;go()});
   }
   document.querySelectorAll('.pads button').forEach(function(b){b.addEventListener('click',function(){call(b.dataset.w)})});
+
+  // The song of the game, in the same layers: a base, and one layer for clear sky, rain, frost and wind.
+  // Browsers only allow sound after a touch, so it starts with the button. Nothing is loaded before that.
+  var music=document.querySelector('.music'),AC=window.AudioContext||window.webkitAudioContext,ac,gains={},playing=false,loading=false;
+  var LOOP=62.608685;
+  function mixTo(w){if(!gains.base)return;var t=ac.currentTime;['clear','rain','frost','wind'].forEach(function(k){var g=gains[k].gain;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(k===w?1:0,t+1.5)})}
+  function startMusic(){
+    if(loading)return;
+    if(ac){ac.resume();return}
+    loading=true;ac=new AC();var main=ac.createGain();main.gain.value=.55;main.connect(ac.destination);
+    var names=['base','clear','rain','frost','wind'];
+    Promise.all(names.map(function(n){return fetch('assets/music-'+n+'.m4a').then(function(r){return r.arrayBuffer()}).then(function(d){return new Promise(function(ok,no){ac.decodeAudioData(d,ok,no)})})})).then(function(bufs){
+      var at=ac.currentTime+.1;
+      bufs.forEach(function(buf,i){
+        var s=ac.createBufferSource(),g=ac.createGain();s.buffer=buf;s.loop=true;s.loopStart=0;s.loopEnd=Math.min(LOOP,buf.duration);
+        g.gain.value=i===0||names[i]===(next||now)?1:0;s.connect(g);g.connect(main);gains[names[i]]=g;s.start(at);
+      });
+      loading=false;if(!playing)ac.suspend();
+    }).catch(function(){loading=false;ac=null;set(false)});
+  }
+  function set(on){
+    playing=on;music.setAttribute('aria-pressed',on);
+    try{localStorage.setItem('avenmoor-music',on?'1':'0')}catch(e){}
+    if(on)startMusic();else if(ac)ac.suspend();
+  }
+  music.addEventListener('click',function(){set(!playing)});
+  // Whoever switched it on before hears it again from their first touch on this page.
+  try{if(localStorage.getItem('avenmoor-music')==='1'){var first=function(e){if(e.target.closest&&e.target.closest('.music'))return;removeEventListener('pointerdown',first);removeEventListener('keydown',first);if(!playing)set(true)};addEventListener('pointerdown',first);addEventListener('keydown',first)}}catch(e){}
+  document.addEventListener('visibilitychange',function(){if(!ac)return;if(document.hidden)ac.suspend();else if(playing)ac.resume()});
   load('sky-clear',function(i){sky.clear=i;size();if(!still)requestAnimationFrame(frame);
     setTimeout(function(){['rain','frost','wind'].forEach(function(w){load('sky-'+w,function(i){sky[w]=i})})},1200)});
   load('pair',function(i){pair=i;paint(0)});
