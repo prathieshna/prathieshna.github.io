@@ -24,7 +24,7 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/jersey.woff2" crossorigin>
 <link rel="preload" as="image" href="assets/sky-clear.webp">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Avenmoor","description":"A retro 2D adventure in which rain, frost and wind open the way. Ten chapters, offline, no ads.","url":"https://prathieshna.github.io/avenmoor/","image":"https://prathieshna.github.io/avenmoor/assets/og.png","applicationCategory":"GameApplication","applicationSubCategory":"Platformer","genre":["Platformer","Adventure"],"operatingSystem":"Android 8.0 or later","gamePlatform":"Android","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/PreOrder"},"author":{"@type":"Person","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"}}
+{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"name":"Avenmoor","description":"A retro 2D adventure in which rain, frost and wind open the way. Ten chapters, offline, no ads.","url":"https://prathieshna.github.io/avenmoor/","image":"https://prathieshna.github.io/avenmoor/assets/og.png","applicationCategory":"GameApplication","applicationSubCategory":"Platformer","genre":["Platformer","Adventure"],"operatingSystem":"Android 8.0 or later","gamePlatform":"Android","playMode":"SinglePlayer","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"installUrl":"https://play.google.com/store/apps/details?id=com.avenmoor.game","sameAs":"https://play.google.com/store/apps/details?id=com.avenmoor.game","author":{"@type":"Person","name":"Prathieshna Vekneswaran","url":"https://prathieshna.github.io/"}}
 </script>
 <style>
 @font-face{font-family:Jacquard;src:url(assets/jacquard.woff2) format("woff2");font-display:swap}
@@ -117,7 +117,7 @@ h1 span{display:inline-block;animation:wave 3.4s ease-in-out infinite;animation-
 #end .last>img{width:100%;height:auto;aspect-ratio:180/277}
 #end .last>div{text-align:center}
 .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-size:38px;line-height:1;padding:20px 38px 22px;--c:var(--red-dark);margin:14px 0 22px}
-span.btn{cursor:default}
+a.btn{transition:transform .1s steps(2)}a.btn:hover{transform:translateY(-3px)}a.btn:active{transform:translateY(2px)}
 footer{position:relative;background:var(--ink);color:var(--pale);padding:44px 0 60px;font-size:23px;text-align:center}
 footer ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin:0 0 22px;padding:0}
 footer a{display:inline-block;padding:6px 0}
@@ -278,8 +278,8 @@ footer a{display:inline-block;padding:6px 0}
   <div class="wrap last">
     <img class="box" src="assets/end.webp" width="180" height="277" loading="lazy" alt="Arin and Neela sit on a stone bridge above a waterfall and look over the green valley">
     <div>
-      <h2>The gate is almost open</h2>
-      <p class="btn box">Soon on Google Play</p>
+      <h2>The gate is open</h2>
+      <a class="btn box" href="https://play.google.com/store/apps/details?id=com.avenmoor.game&amp;referrer=utm_source%3Dportfolio%26utm_medium%3Dwebsite" target="_blank" rel="noopener">Get it on Google Play</a>
       <p>For Android 8 and later.</p>
     </div>
   </div>
