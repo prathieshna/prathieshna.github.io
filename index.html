@@ -162,7 +162,18 @@ h2{font-weight:700;font-size:clamp(34px,4.6vw,60px);line-height:1.04;letter-spac
 .app .go a:hover{background:var(--o);color:#fff}
 .app .go a:active{border-radius:14px}
 .app .go .ms{font-size:20px}
-.a-avenmoor{--c:#c5dcff;--o:#1b2440}
+/* Avenmoor looks like the game: dot-matrix night and its own pixel fonts, with the same rounded card as the others. */
+@font-face{font-family:Jacquard;src:url(avenmoor/assets/jacquard.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jersey;src:url(avenmoor/assets/jersey.woff2) format("woff2");font-display:swap}
+.a-avenmoor{--c:#1b2440;--o:#fffaec;--gold:#ffd670;--d:4px;font-family:Jersey,"Courier New",monospace;background:radial-gradient(circle,rgba(255,250,236,.07) 1px,transparent 1.2px) 0 0/6px 6px,linear-gradient(#1b2440 55%,#3e2870)}
+.a-avenmoor img{image-rendering:pixelated}
+.a-avenmoor .new{background:var(--gold);color:#1b2440;font:400 18px/1 Jersey,monospace;padding:6px 10px 7px}
+.a-avenmoor h3{font:400 40px/.95 Jacquard,Georgia,serif;letter-spacing:0;color:var(--o);text-shadow:3px 3px 0 #0d1226}
+.a-avenmoor p{font-size:21px;line-height:1.2}
+.a-avenmoor .tech{font-size:18px;color:var(--gold);opacity:1}
+.a-avenmoor .go a,.a-avenmoor .go .play,.a-avenmoor .go a:active{font:400 22px/1 Jersey,monospace;background:#de3a42;color:var(--o);box-shadow:0 var(--d) 0 #8f1f33;transition:transform .1s steps(2)}
+.a-avenmoor .go a:hover,.a-avenmoor .go .play:hover{background:#de3a42;color:var(--o);transform:translateY(-2px)}
+.a-avenmoor .go a:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 .a-yaphop,.a-taxgenie{--c:var(--yellow-c);--o:var(--yellow-on)}
 .a-cellsight{--c:var(--purple-c);--o:var(--purple-on)}
 .a-localcast,.a-bookfinder{--c:var(--coral-c);--o:var(--coral-on)}
