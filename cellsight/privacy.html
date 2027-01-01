@@ -121,7 +121,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
   <header class="doc-head">
     <span class="eyebrow">Privacy Policy</span>
     <h1>CellSight</h1>
-    <p class="meta"><strong>Effective &amp; last updated:</strong> December 13, 2026</p>
+    <p class="meta"><strong>Effective &amp; last updated:</strong> January 1, 2027</p>
     <p class="meta"><strong>Developer:</strong> Prathieshna Vekneswaran, an individual developer based in Sri Lanka</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:prathieshnav@gmail.com">prathieshnav@gmail.com</a></p>
   </header>
@@ -131,7 +131,8 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
     <ul>
       <li>CellSight reads mobile-network and WiFi details from your phone to show signal strength. Those readings, your history and your location never leave your device. We run no server and have no accounts.</li>
       <li>The speed test sends test data to a public speed-test server you choose (Cloudflare or a LibreSpeed server). Like any website, that server sees your IP address.</li>
-      <li>We show one banner ad through Google AdMob. Google's SDK collects some technical data (such as an advertising identifier) on its own. We add no analytics or tracking of our own.</li>
+      <li>We show one banner ad through Google AdMob. Google's SDK collects some technical data (such as an advertising identifier) on its own.</li>
+      <li>To improve the app, it sends anonymous usage statistics (which screens and tools are used) and crash reports through Google Firebase. Never your signal readings, location or network names. You can switch each off in Settings &rarr; Privacy.</li>
       <li>"CellSight Pro" (no ads plus the Pro tools) is a one-time purchase handled entirely by Google Play. We never see your payment details.</li>
       <li>We don't sell your information. If you're in California or the EU/UK, see the sections below for your specific rights.</li>
     </ul>
@@ -145,7 +146,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li><a href="#permissions">3. Permissions and why they're needed</a></li>
       <li><a href="#not-collect">4. Information we do not collect</a></li>
       <li><a href="#network">5. Network connections the app makes</a></li>
-      <li><a href="#ads">6. Advertising (Google AdMob)</a></li>
+      <li><a href="#ads">6. Advertising (Google AdMob)</a></li><li><a href="#stats">6a. Usage statistics and crash reports</a></li>
       <li><a href="#purchases">7. Purchases (Google Play Billing)</a></li>
       <li><a href="#sharing">8. Sharing, sale, and remarketing</a></li>
       <li><a href="#retention">9. Data retention, deletion &amp; security</a></li>
@@ -196,7 +197,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li>Require or offer account creation, sign-in, or any form of user profile.</li>
       <li>Operate any backend server that the App sends your readings, history, WiFi list or location to.</li>
       <li>Crowdsource signal data or share it with mobile network operators or data brokers.</li>
-      <li>Use any analytics SDK (e.g. Firebase Analytics) beyond what is described in Section 6.</li>
+      <li>Use any analytics beyond the anonymous usage statistics and crash reports described in Section 6a.</li>
       <li>Use cookies, pixels, or remarketing tags of our own.</li>
     </ul>
   </section>
@@ -223,6 +224,18 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
     </table>
     <p>This collection is performed by Google, under <strong>Google's own privacy policy</strong> (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>) and its <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policy for publishers and advertisers</a>, not ours. We do not receive your advertising ID, IP address, or any user-level ad data; we only see aggregated reporting. The signal readings, WiFi data and location the App reads (Section 2) are never passed to AdMob.</p>
     <p>In the EEA, UK and Switzerland, and wherever the law requires it, the App asks for your consent through Google's User Messaging Platform before ads are personalised.</p>
+  </section>
+
+  <section id="stats">
+    <h2>6a. Usage statistics and crash reports (Google Firebase)</h2>
+    <p>To learn which tools help people, why they install the app and where it fails, CellSight uses Google Analytics for Firebase and Firebase Crashlytics.</p>
+    <ul>
+      <li><strong>Usage statistics:</strong> which screens you open and in what order, taps on tools and actions, test outcomes as ranges (for example "50 to 100 Mbps", bufferbloat grade), why a test failed (as a category such as "timeout"), the reason you picked in onboarding, and coarse traits such as Pro yes/no, number of SIM slots, whether 5G was seen, compass present, theme, language, logging on/off and widget count. Firebase adds a random ID for this installation, first open and session times, phone model, Android version, app version and a rough region derived from your IP address.</li>
+      <li><strong>Crash reports:</strong> if the app crashes or runs into an unexpected error, the technical error, the screen it happened on, app version, phone model, Android version and the same coarse traits.</li>
+      <li><strong>Never sent:</strong> signal values, cell or tower IDs, Wi-Fi names or router addresses, IP addresses you test, your location, operator name, or session names and notes. Statistics are not linked to the advertising ID and are not used for ads.</li>
+      <li><strong>Your choice:</strong> both are on by default. Switch either off in Settings &rarr; Privacy ("Share anonymous usage statistics", "Send crash reports"); switching statistics off deletes this installation's analytics data from the phone. Where the law requires consent (for example in the EU and UK), statistics follow your answer in the consent form. Google keeps analytics data for 14 months.</li>
+    </ul>
+    <p>See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy and security</a>.</p>
   </section>
 
   <section id="purchases">
@@ -257,6 +270,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li><strong>On Android:</strong> Settings → Privacy (or Google) → Ads → turn off "Personalized ads," or, on Android 12+, delete your advertising ID entirely.</li>
       <li><strong>Via your Google Account:</strong> visit <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a> to control ad personalization.</li>
       <li><strong>Industry opt-outs:</strong> <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a> (US) and <a href="https://www.youronlinechoices.eu" target="_blank" rel="noopener">youronlinechoices.eu</a> (EU).</li>
+      <li><strong>Usage statistics and crash reports:</strong> switch them off in CellSight &rarr; Settings &rarr; Privacy.</li>
       <li><strong>Permissions:</strong> revoke location, phone or notification permission any time in Android settings.</li>
     </ul>
   </section>

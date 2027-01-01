@@ -121,7 +121,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
   <header class="doc-head">
     <span class="eyebrow">Privacy Policy</span>
     <h1>Tax Genie</h1>
-    <p class="meta"><strong>Effective &amp; last updated:</strong> June 28, 2026</p>
+    <p class="meta"><strong>Effective &amp; last updated:</strong> January 1, 2027</p>
     <p class="meta"><strong>Developer:</strong> Prathieshna Vekneswaran, an individual developer based in Sri Lanka</p>
     <p class="meta"><strong>Contact:</strong> <a href="mailto:prathieshnav@gmail.com">prathieshnav@gmail.com</a></p>
   </header>
@@ -130,7 +130,8 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
     <h2>In plain language</h2>
     <ul>
       <li>Tax Genie does the tax calculation entirely on your device. We don't ask you to create an account, and we don't collect your name, email, or financial figures on any server we run.</li>
-      <li>We show ads through Google AdMob. To do that, Google's SDK collects some technical data (like an advertising identifier) on its own — we don't add any tracking, analytics, or remarketing on top of that.</li>
+      <li>We show ads through Google AdMob. To do that, Google's SDK collects some technical data (like an advertising identifier) on its own.</li>
+      <li>To improve the App, it sends anonymous usage statistics (which screens and options are used) and crash reports through Google Firebase. Never your income, amounts or tax. You can switch each off under "Privacy choices" on the home screen.</li>
       <li>We don't sell your information, and we don't run marketing or remarketing campaigns of our own.</li>
       <li>If you're in California or the EU/UK, see the dedicated sections below for your specific rights and how to use them.</li>
     </ul>
@@ -141,7 +142,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
     <ol>
       <li><a href="#scope">1. Scope of this policy</a></li>
       <li><a href="#not-collect">2. Information we do not collect</a></li>
-      <li><a href="#ads">3. Information collected for advertising (Google AdMob)</a></li>
+      <li><a href="#ads">3. Information collected for advertising (Google AdMob)</a></li><li><a href="#stats">3a. Usage statistics and crash reports</a></li>
       <li><a href="#use">4. How that information is used</a></li>
       <li><a href="#sharing">5. Sharing, sale, and remarketing</a></li>
       <li><a href="#retention">6. Data retention &amp; security</a></li>
@@ -168,7 +169,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li>Require or offer account creation, sign-in, or any form of user profile.</li>
       <li>Collect your name, email address, phone number, National Identity Card number, Tax Identification Number, or any of the income figures you enter into the calculator.</li>
       <li>Operate any backend server that the App sends your answers to. All calculations run locally, on your device.</li>
-      <li>Use any analytics SDK (e.g. Firebase Analytics, Mixpanel) beyond what is described in Section 3.</li>
+      <li>Use any analytics beyond the anonymous usage statistics and crash reports described in Section 3a.</li>
       <li>Use cookies, pixels, or remarketing tags of our own.</li>
     </ul>
     <p>The App does store your last few calculations <em>locally on your own device</em> (so you can glance back at them), using Android's on-device storage. That data is never transmitted to us and is deleted automatically if you clear the App's data or use the in-app "Clear history" option.</p>
@@ -184,6 +185,18 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <tr><td>App interaction data</td><td>Ad impressions, clicks, and basic in-app events used for ad delivery and frequency capping</td></tr>
     </table>
     <p>This collection is performed by Google, under <strong>Google's own privacy policy</strong> (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>) and its <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policy for publishers and advertisers</a> — not ours. We do not receive your individual advertising ID, IP address, or any user-level ad data; we only see aggregated, anonymized reporting (e.g. "X ad impressions this month, estimated revenue Y").</p>
+  </section>
+
+  <section id="stats">
+    <h2>3a. Usage statistics and crash reports (Google Firebase)</h2>
+    <p>To learn which parts of the App help people and where they get stuck, the App uses Google Analytics for Firebase and Firebase Crashlytics.</p>
+    <ul>
+      <li><strong>Usage statistics:</strong> which screens you open and in what order, which question in the calculator you stop at, which kinds of income and reliefs you select (for example "employment: yes"), whether the result is a balance payable or a refund, and taps on buttons such as "Start" or "Rate". Firebase adds a random ID for this installation, first open and session times, phone model, Android version, language, app version and a rough region derived from your IP address.</li>
+      <li><strong>Crash reports:</strong> if the App crashes, the technical error (stack trace), the screen it happened on, app version, phone model and Android version.</li>
+      <li><strong>Never sent:</strong> any amount you type (income, tax deducted, payments), your results in rupees, your name or any other identifier. Statistics are not linked to the advertising ID and are not used for ads.</li>
+      <li><strong>Your choice:</strong> both are on by default. Switch either off under "Privacy choices" on the home screen; switching statistics off deletes this installation's analytics data from the phone. Google keeps analytics data for 14 months.</li>
+    </ul>
+    <p>See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy and security</a>.</p>
   </section>
 
   <section id="use">
@@ -220,6 +233,7 @@ footer.site p{width:100%;font-size:13.5px;color:var(--on-surface-variant)}
       <li><strong>Industry opt-outs:</strong> <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a> (US) and <a href="https://www.youronlinechoices.eu" target="_blank" rel="noopener">youronlinechoices.eu</a> (EU) let you opt out of participating ad networks' personalization more broadly.</li>
     </ul>
     <p>Turning ad personalization off means you'll still see ads (the App is ad-supported), but they'll be less tailored to you.</p>
+    <p><strong>Usage statistics and crash reports:</strong> open the App, tap "Privacy choices" at the bottom of the home screen, and switch off "Share usage statistics" and/or "Send crash reports".</p>
   </section>
 
   <section id="children">
