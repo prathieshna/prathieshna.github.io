@@ -1,0 +1,103 @@
+# Prathieshna Vekneswaran
+
+> Senior Android engineer in Sri Lanka (Senior Software Engineer at Apadmi) and independent developer of eight Android apps on Google Play. Available for freelance Android work.
+
+This site has the portfolio, one page per app, and plain-language guides that answer common questions each app helps with. Every guide lists its sources.
+
+## Portfolio
+
+- [Portfolio and contact](https://prathieshna.github.io/): experience, services, talks, articles and how to hire me
+
+## CellSight
+
+- [CellSight: 5G, LTE & WiFi signal strength meter for Android](https://prathieshna.github.io/cellsight/): Free signal strength meter for Android. See 4G and 5G signal in dBm, RSRP, RSRQ, SINR and band for each SIM, plus a WiFi analyzer and a coverage map.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.prathieshna.cellsight)
+- [Short video](https://www.youtube.com/shorts/zcpaGEwLQ_s)
+- [Good signal strength in dBm: RSRP, RSRQ and SINR chart](https://prathieshna.github.io/cellsight/what-is-good-signal-strength.html): What is a good RSRP, RSRQ and SINR for 4G and 5G? Simple dBm charts, what each number means, and how to check your signal strength on Android.
+- [Best place for a 4G or 5G router, and how to align it](https://prathieshna.github.io/cellsight/best-place-for-4g-5g-router.html): Where should a 4G or 5G router go, and which way should it face? Compare rooms by RSRP and SINR, align the antenna, and pick the winner with a free tool.
+- ["Unlimited" tunnel VPNs: how they work and the real risks](https://prathieshna.github.io/cellsight/tunnel-vpn-unlimited-package-risks.html): Sellers offer V2Ray-style tunnels that pass all traffic off as an unlimited video-call or study package. What that does, what you risk, and better options.
+- [Why is my mobile signal weak indoors? Walls, glass and bands](https://prathieshna.github.io/cellsight/weak-signal-indoors.html): Strong signal outside, slow internet inside? See how concrete and coated glass block 4G and 5G, try the wall calculator, and learn what fixes it.
+- [Full bars but slow internet? What bars do not tell you](https://prathieshna.github.io/cellsight/full-bars-slow-internet.html): Why your mobile internet is slow with full signal bars: busy cells, noise and slow bands. Find your cause with a 5-minute test and a free calculator.
+- [Which 4G or 5G band am I on? How to check on Android](https://prathieshna.github.io/cellsight/which-4g-5g-band-am-i-on.html): How to see which LTE or 5G band your Android phone is using, what B3, B40 or n78 mean, how to work out the band from EARFCN, and why it matters indoors.
+- [Privacy policy](https://prathieshna.github.io/cellsight/privacy.html)
+
+## LocalCast
+
+- [LocalCast: digital signage app for Android TV and Google TV](https://prathieshna.github.io/localcast/): Turn an Android TV into a menu board, queue display, timer or teleprompter. Run it from your phone over your own Wi-Fi. No account, no cloud, no monthly fee.
+- [Google Play listing](https://play.google.com/store/apps/details?id=prathieshna.localcast.app)
+- [Short video](https://www.youtube.com/shorts/co8lONpi4ZE)
+- [Queue display on a TV: make waiting feel shorter](https://prathieshna.github.io/localcast/make-waiting-feel-shorter.html): How to run a token or queue display on a TV you already own, and what research says about why waiting feels so long in a clinic, shop or salon.
+- [TV menu board text size: how big should letters be?](https://prathieshna.github.io/localcast/tv-menu-text-size.html): How large should text on a TV menu or notice be? Use the free calculator, based on accessibility rules for signs, and follow a simple layout checklist.
+- [Teleprompter speed: words per minute and script timer](https://prathieshna.github.io/localcast/teleprompter-speaking-speed.html): How fast should a teleprompter scroll? Time your script with the free calculator, set up a TV as a teleprompter, and sound natural when you read.
+- [How to turn a TV into a digital sign, free or low cost](https://prathieshna.github.io/localcast/turn-tv-into-digital-sign.html): Use a TV you own as a digital sign. Compare USB, casting and signage apps, work out the electricity, and avoid screen burn-in. For shops and clinics.
+- [Privacy policy](https://prathieshna.github.io/localcast/privacy.html)
+
+## ProvoLog
+
+- [ProvoLog: encrypted field notes app for Android, offline](https://prathieshna.github.io/provolog/): Encrypted field notes for Android with photos, voice and GPS, all time-stamped. Works offline and exports a PDF report. No account, no cloud.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.prathieshna.provolog)
+- [Short video](https://www.youtube.com/shorts/qobryxSzdVQ)
+- [How to check if a photo was edited with Content Credentials](https://prathieshna.github.io/provolog/check-if-a-photo-was-edited.html): Check whether a photo changed after it was taken. How C2PA Content Credentials work, how to verify a file for free, and what the result does and does not prove.
+- [Site inspection checklist and report template (free)](https://prathieshna.github.io/provolog/site-inspection-checklist.html): A free site inspection checklist and a field notes template you can copy. What to write, which photos to take, and how to keep a record people can trust.
+- [Why we forget details, and why notes made on the spot help](https://prathieshna.github.io/provolog/why-we-forget-details.html): How fast do we forget? The forgetting curve, how later information changes memory, and a simple routine for notes you can rely on months later.
+- [Construction daily log template, with a filled example](https://prathieshna.github.io/provolog/construction-daily-log-template.html): A free construction daily log template to copy, with a filled example. What to write each day, which photos to take, and how to avoid gaps in the record.
+- [Privacy policy](https://prathieshna.github.io/provolog/privacy.html)
+
+## Yaphop
+
+- [Yaphop: anonymous chat app for Android, no sign-up](https://prathieshna.github.io/yaphop/): Free anonymous one-to-one text chat with someone new. No email or phone number. Pick an animal, say hi, and hop on when you like. Ages 18 and up.
+- [Google Play listing](https://play.google.com/store/apps/details?id=lk.prathieshna.yaphop)
+- [Short video](https://www.youtube.com/shorts/-95-up1hQaM)
+- [60 conversation starters for chatting with someone new](https://prathieshna.github.io/yaphop/conversation-starters.html): Sixty easy conversation starters for texting someone you have just met, sorted by mood, plus how to keep a chat going and how to end it kindly.
+- [How to chat with strangers online safely: 9 simple rules](https://prathieshna.github.io/yaphop/chat-with-strangers-safely.html): Nine simple rules for safe anonymous chat: what never to share, how to spot a scam or a bot, and what to check before you install a chat app.
+- [Why is it easier to talk to strangers? Opening up anonymously](https://prathieshna.github.io/yaphop/why-strangers-are-easier-to-talk-to.html): Want to vent or talk to someone anonymously, for free? What research says about opening up to a stranger, how to start, and how to stay safe.
+- [Privacy policy](https://prathieshna.github.io/yaphop/privacy.html)
+
+## Quitit
+
+- [Quitit: free quit smoking and habit tracker with a days counter](https://prathieshna.github.io/quitit/): Free quit tracker for Android. Count your days, ride out cravings with a breathing timer, keep a private journal and find your triggers. No ads, no account.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.prathieshna.quitit)
+- [Short video](https://www.youtube.com/shorts/jczvRSSGJBo)
+- [How long does it take to change a habit? Not 21 days](https://prathieshna.github.io/quitit/how-long-to-change-a-habit.html): The 21-day rule is a myth. See what studies found about how long habits take, why one slip does not ruin it, and how to plan your first two months.
+- [What to do when a craving hits: a 3-minute plan](https://prathieshna.github.io/quitit/what-to-do-when-a-craving-hits.html): A craving feels endless but changes from minute to minute. What experiments say about distraction, a free breathing timer, and how to find your triggers.
+- [How long do nicotine cravings last? A day-by-day timeline](https://prathieshna.github.io/quitit/how-long-do-nicotine-cravings-last.html): One craving usually passes in 3 to 5 minutes, and the worst is over within two weeks. See the timeline from health services and what helps on each day.
+- [Privacy policy](https://prathieshna.github.io/quitit/privacy.html)
+
+## Tax Genie
+
+- [Tax Genie: Sri Lanka income tax and salary calculator 2026/27](https://prathieshna.github.io/taxgenie/): Free Sri Lanka income tax calculator for Android. Answer plain questions and see every line of the working, for each year since 2018/19. Estimates only.
+- [Google Play listing](https://play.google.com/store/apps/details?id=lk.prathieshna.taxgenie)
+- [Short video](https://www.youtube.com/shorts/dswKS7U8kQA)
+- [APIT calculator 2025/26 and 2026/27 (PAYE), Sri Lanka](https://prathieshna.github.io/taxgenie/how-apit-is-calculated.html): Free APIT calculator for Sri Lanka. Enter your monthly salary and see the PAYE tax band by band, with the official IRD table and worked examples.
+- [EPF and ETF calculator for Sri Lanka: 8%, 12% and 3%](https://prathieshna.github.io/taxgenie/epf-etf-calculator.html): Work out EPF and ETF on your salary in Sri Lanka. What you pay, what your employer adds, which allowances count, and how to check it on your payslip.
+- [Privacy policy](https://prathieshna.github.io/taxgenie/privacy.html)
+
+## Book Finder
+
+- [Book Finder: free books, audiobooks and ISBN scanner](https://prathieshna.github.io/bookfinder/): Search millions of books, read free classics, listen to free audiobooks and scan a barcode to look up any book. Android app, no account needed.
+- [Google Play listing](https://play.google.com/store/apps/details?id=lk.prathieshna.bookfinder)
+- [Short video](https://www.youtube.com/shorts/EodHA9Ic788)
+- [Books vs short videos: what research says about attention](https://prathieshna.github.io/bookfinder/books-vs-short-videos.html): Is "brain rot" real? What studies found on short videos, attention and reading, what China changed for micro dramas, and an easy way to swap 20 minutes.
+- [Free books to read online legally, no sign-up needed](https://prathieshna.github.io/bookfinder/free-books-legally.html): Where to read free books online and hear free audiobooks legally, without a subscription. The main libraries, file types and how to spot a pirate site.
+- [How to find a book by description, plot or cover](https://prathieshna.github.io/bookfinder/find-a-book-by-description.html): Forgot the title and author? How to find a book from its plot, a character, a line or the cover, with a free search builder and places to ask people.
+- [Public domain books 2027: the list, and where they are free](https://prathieshna.github.io/bookfinder/public-domain-books-2027.html): Books from 1931 enter the US public domain on 1 January 2027. See the best-known titles, when each becomes free elsewhere, and how to check any book.
+- [Privacy policy](https://prathieshna.github.io/bookfinder/privacy.html)
+
+## Avenmoor
+
+- [Avenmoor: a free offline retro adventure for Android](https://prathieshna.github.io/avenmoor/): Climb the rain, walk the frost, ride the wind. A retro 2D platformer with ten chapters, sword fights, magic and a story told aloud. Free, offline, no ads.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.avenmoor.game)
+- [Short video](https://www.youtube.com/shorts/ydizV7cy3Rc)
+- [Privacy policy](https://prathieshna.github.io/avenmoor/privacy.html)
+
+## Articles
+
+- [I build and ship Android apps on my own. Here are eight, and what each one taught me](https://medium.com/@prathieshnav_34934/i-build-and-ship-android-apps-on-my-own-here-are-eight-and-what-each-one-taught-me-b36719e9ae04)
+- [Running a secure web server inside an Android TV app](https://medium.com/@prathieshnav_34934/running-a-secure-web-server-inside-an-android-tv-app-de88d4824881)
+- [Reading 4G and 5G signal on Android: the null the SDK says can't happen](https://medium.com/@prathieshnav_34934/reading-4g-and-5g-signal-on-android-the-null-the-sdk-says-cant-happen-edd223d322c9)
+
+## Elsewhere
+
+- [YouTube channel](https://www.youtube.com/@prathieshna)
+- [GitHub](https://github.com/prathieshna)
+- [LinkedIn](https://www.linkedin.com/in/prathieshna)
