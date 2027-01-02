@@ -19,6 +19,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [Why is my mobile signal weak indoors? Walls, glass and bands](https://prathieshna.github.io/cellsight/weak-signal-indoors.html): Strong signal outside, slow internet inside? See how concrete and coated glass block 4G and 5G, try the wall calculator, and learn what fixes it.
 - [Full bars but slow internet? What bars do not tell you](https://prathieshna.github.io/cellsight/full-bars-slow-internet.html): Why your mobile internet is slow with full signal bars: busy cells, noise and slow bands. Find your cause with a 5-minute test and a free calculator.
 - [Which 4G or 5G band am I on? How to check on Android](https://prathieshna.github.io/cellsight/which-4g-5g-band-am-i-on.html): How to see which LTE or 5G band your Android phone is using, what B3, B40 or n78 mean, how to work out the band from EARFCN, and why it matters indoors.
+- [Phone shows LTE instead of 5G? Why, and how to check on Android](https://prathieshna.github.io/cellsight/lte-instead-of-5g.html): Why your Android phone shows LTE or 4G instead of 5G: how non-standalone 5G works, why the icon changes, and how to tell a normal switch from a real problem.
 - [Privacy policy](https://prathieshna.github.io/cellsight/privacy.html)
 
 ## LocalCast
@@ -68,7 +69,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [Tax Genie: Sri Lanka income tax and salary calculator 2026/27](https://prathieshna.github.io/taxgenie/): Free Sri Lanka income tax calculator for Android. Answer plain questions and see every line of the working, for each year since 2018/19. Estimates only.
 - [Google Play listing](https://play.google.com/store/apps/details?id=lk.prathieshna.taxgenie)
 - [Short video](https://www.youtube.com/shorts/dswKS7U8kQA)
-- [APIT calculator 2025/26 and 2026/27 (PAYE), Sri Lanka](https://prathieshna.github.io/taxgenie/how-apit-is-calculated.html): Free APIT calculator for Sri Lanka. Enter your monthly salary and see the PAYE tax band by band, with the official IRD table and worked examples.
+- [APIT tax table 2026/27 and PAYE calculator, Sri Lanka](https://prathieshna.github.io/taxgenie/how-apit-is-calculated.html): Free APIT calculator for Sri Lanka. Enter your monthly salary and see the PAYE tax band by band, with the official IRD table and worked examples.
 - [EPF and ETF calculator for Sri Lanka: 8%, 12% and 3%](https://prathieshna.github.io/taxgenie/epf-etf-calculator.html): Work out EPF and ETF on your salary in Sri Lanka. What you pay, what your employer adds, which allowances count, and how to check it on your payslip.
 - [Privacy policy](https://prathieshna.github.io/taxgenie/privacy.html)
 
