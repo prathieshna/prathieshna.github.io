@@ -71,6 +71,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [Short video](https://www.youtube.com/shorts/dswKS7U8kQA)
 - [APIT tax table 2026/27 and PAYE calculator, Sri Lanka](https://prathieshna.github.io/taxgenie/how-apit-is-calculated.html): Free APIT calculator for Sri Lanka. Enter your monthly salary and see the PAYE tax band by band, with the official IRD table and worked examples.
 - [EPF and ETF calculator for Sri Lanka: 8%, 12% and 3%](https://prathieshna.github.io/taxgenie/epf-etf-calculator.html): Work out EPF and ETF on your salary in Sri Lanka. What you pay, what your employer adds, which allowances count, and how to check it on your payslip.
+- [Bonus tax calculator for Sri Lanka: APIT on bonuses, 2026/27](https://prathieshna.github.io/taxgenie/bonus-tax-calculator.html): How much tax comes off a bonus in Sri Lanka, using the IRD's Table 02 method, with a calculator and worked examples. Also covers gratuity (Table 03).
 - [Privacy policy](https://prathieshna.github.io/taxgenie/privacy.html)
 
 ## Book Finder
