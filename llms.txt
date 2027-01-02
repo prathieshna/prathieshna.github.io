@@ -31,6 +31,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [TV menu board text size: how big should letters be?](https://prathieshna.github.io/localcast/tv-menu-text-size.html): How large should text on a TV menu or notice be? Use the free calculator, based on accessibility rules for signs, and follow a simple layout checklist.
 - [Teleprompter speed: words per minute and script timer](https://prathieshna.github.io/localcast/teleprompter-speaking-speed.html): How fast should a teleprompter scroll? Time your script with the free calculator, set up a TV as a teleprompter, and sound natural when you read.
 - [How to turn a TV into a digital sign, free or low cost](https://prathieshna.github.io/localcast/turn-tv-into-digital-sign.html): Use a TV you own as a digital sign. Compare USB, casting and signage apps, work out the electricity, and avoid screen burn-in. For shops and clinics.
+- [Signage TV vs normal TV: can a regular TV be a digital sign?](https://prathieshna.github.io/localcast/signage-tv-vs-normal-tv.html): Can you use a normal TV for digital signage? How commercial displays differ in running hours, brightness and warranty, and when a home TV is good enough.
 - [Privacy policy](https://prathieshna.github.io/localcast/privacy.html)
 
 ## ProvoLog
@@ -42,6 +43,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [Site inspection checklist and report template (free)](https://prathieshna.github.io/provolog/site-inspection-checklist.html): A free site inspection checklist and a field notes template you can copy. What to write, which photos to take, and how to keep a record people can trust.
 - [Why we forget details, and why notes made on the spot help](https://prathieshna.github.io/provolog/why-we-forget-details.html): How fast do we forget? The forgetting curve, how later information changes memory, and a simple routine for notes you can rely on months later.
 - [Construction daily log template, with a filled example](https://prathieshna.github.io/provolog/construction-daily-log-template.html): A free construction daily log template to copy, with a filled example. What to write each day, which photos to take, and how to avoid gaps in the record.
+- [How to timestamp photos on Android, and when a timestamp proves anything](https://prathieshna.github.io/provolog/timestamp-photos-on-android.html): Add the date and time to photos on Android, see the date already saved in every photo, and learn why a timestamp alone is weak proof.
 - [Privacy policy](https://prathieshna.github.io/provolog/privacy.html)
 
 ## Yaphop
@@ -62,6 +64,7 @@ This site has the portfolio, one page per app, and plain-language guides that an
 - [How long does it take to change a habit? Not 21 days](https://prathieshna.github.io/quitit/how-long-to-change-a-habit.html): The 21-day rule is a myth. See what studies found about how long habits take, why one slip does not ruin it, and how to plan your first two months.
 - [What to do when a craving hits: a 3-minute plan](https://prathieshna.github.io/quitit/what-to-do-when-a-craving-hits.html): A craving feels endless but changes from minute to minute. What experiments say about distraction, a free breathing timer, and how to find your triggers.
 - [How long do nicotine cravings last? A day-by-day timeline](https://prathieshna.github.io/quitit/how-long-do-nicotine-cravings-last.html): One craving usually passes in 3 to 5 minutes, and the worst is over within two weeks. See the timeline from health services and what helps on each day.
+- [Is quitting vaping cold turkey dangerous? What to expect, day by day](https://prathieshna.github.io/quitit/quitting-vaping-cold-turkey.html): What happens when you stop vaping all at once: the withdrawal symptoms, when they peak, how long they last, and when cutting down is the better plan.
 - [Privacy policy](https://prathieshna.github.io/quitit/privacy.html)
 
 ## Tax Genie
